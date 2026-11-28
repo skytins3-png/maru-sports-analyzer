@@ -17,6 +17,26 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Check every embedded JavaScript block
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          import pathlib,subprocess,tempfile
+          class P(HTMLParser):
+              def __init__(self):super().__init__();self.active=False;self.parts=[]
+              def handle_starttag(self,t,a):
+                  if t=='script':self.active=True;self.parts.append('')
+              def handle_endtag(self,t):
+                  if t=='script':self.active=False
+              def handle_data(self,d):
+                  if self.active:self.parts[-1]+=d
+          p=P();p.feed(pathlib.Path('maru-toto-webapp/index.html').read_text())
+          assert len(p.parts)>0
+          for i,js in enumerate(p.parts):
+              f=pathlib.Path(tempfile.gettempdir())/f'maru-test-{i}.js'
+              f.write_text(js);subprocess.run(['node','--check',str(f)],check=True)
+          print('JavaScript syntax OK:',len(p.parts),'blocks')
+          PY
       - name: Build standalone Android package
         shell: bash
         run: |
@@ -51,8 +71,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view maru-toto-android-v1 >/dev/null 2>&1; then
+          if gh release view maru-toto-android-revised-v1 >/dev/null 2>&1; then
             echo "Existing signed installer retained. App content updates independently."
           else
-            gh release create maru-toto-android-v1 build/MARU_TOTO.apk --title "MARU TOTO Android 1.0" --notes "Standalone Android launcher. The program content refreshes from the repository; the installed APK shell does not silently reinstall."
+            gh release create maru-toto-android-revised-v1 build/MARU_TOTO.apk --title "MARU TOTO 개선판 1.1" --notes "Corrected Android launcher; separate package, safe system bar insets, native gallery saving. Web program refreshes automatically. Old installer retained."
           fi
