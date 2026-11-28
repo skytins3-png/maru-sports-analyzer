@@ -1,0 +1,74 @@
+name: MARU TOTO web app deployment
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'maru-toto-webapp/**'
+      - '.github/workflows/maru-toto-webapp.yml'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: maru-toto-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Build versioned application
+        env:
+          BUILD: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, shutil, struct, zlib, math
+          src=pathlib.Path('maru-toto-webapp')
+          dst=pathlib.Path('_site/maru-toto')
+          shutil.copytree(src,dst)
+          build=os.environ['BUILD']
+          p=dst/'index.html'
+          html=p.read_text(encoding='utf-8')
+          html=html.replace('<meta charset="utf-8">','<meta charset="utf-8"><meta name="maru-build" content="'+build+'">',1)
+          html=html.replace("let current='',pending=false","let current=document.querySelector('meta[name=maru-build]').content,pending=false",1)
+          p.write_text(html,encoding='utf-8')
+          s=dst/'sw.js';s.write_text(s.read_text().replace('__BUILD__',build))
+          (dst/'version.json').write_text(json.dumps({'build':build}))
+          def chunk(tag,data):
+              return struct.pack('>I',len(data))+tag+data+struct.pack('>I',zlib.crc32(tag+data)&0xffffffff)
+          for n in (192,512):
+              pix=[]
+              for y in range(n):
+                  row=bytearray([0])
+                  for x in range(n):
+                      X=(x+.5)/n;Y=(y+.5)/n
+                      col=(16,45,81)
+                      if (X-.5)**2+(Y-.5)**2<.31**2:col=(235,245,255)
+                      if (X-.5)**2+(Y-.5)**2<.12**2:col=(16,45,81)
+                      for j in range(5):
+                          a=j*2*math.pi/5
+                          if (X-(.5+.245*math.cos(a)))**2+(Y-(.5+.245*math.sin(a)))**2<.065**2:col=(16,45,81)
+                      row.extend(col)
+                  pix.append(row)
+              data=b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>IIBBBBB',n,n,8,2,0,0,0))+chunk(b'IDAT',zlib.compress(b''.join(pix)))+chunk(b'IEND',b'')
+              (dst/f'icon-{n}.png').write_bytes(data)
+          pathlib.Path('_site/index.html').write_text('<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>MARU TOTO</title><a href="./maru-toto/">MARU TOTO 열기</a></html>',encoding='utf-8')
+          pathlib.Path('_site/.nojekyll').touch()
+          PY
+          node --check _site/maru-toto/sw.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
