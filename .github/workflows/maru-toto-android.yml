@@ -71,8 +71,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view maru-toto-android-revised-v1 >/dev/null 2>&1; then
+          if gh release view maru-toto-android-revised-v1-1 >/dev/null 2>&1; then
             echo "Existing signed installer retained. App content updates independently."
           else
-            gh release create maru-toto-android-revised-v1 build/MARU_TOTO.apk --title "MARU TOTO 개선판 1.1" --notes "Corrected Android launcher; separate package, safe system bar insets, native gallery saving. Web program refreshes automatically. Old installer retained."
+            gh release create maru-toto-android-revised-v1-1 build/MARU_TOTO.apk --title "MARU TOTO 개선판 1.1" --notes "Corrected Android launcher; separate package, safe system bar insets, native gallery saving. Web program refreshes automatically. Old installer retained."
           fi
