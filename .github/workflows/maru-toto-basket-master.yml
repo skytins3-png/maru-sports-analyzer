@@ -1,0 +1,32 @@
+name: MARU basketball historical data
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/maru_toto_basket_master.py'
+      - '.github/workflows/maru-toto-basket-master.yml'
+  schedule:
+    - cron: '41 2,8,14,20 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: maru-basket-history
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4
+      - run: python -m py_compile scripts/maru_toto_basket_master.py
+      - run: python scripts/maru_toto_basket_master.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add maru-toto-public-cache/basket_master.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh completed basketball games'
+            git pull --rebase
+            git push
+          fi
