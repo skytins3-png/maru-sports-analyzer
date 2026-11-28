@@ -1,0 +1,5 @@
+const CACHE='maru-toto-shell-__BUILD__';
+const SHELL=new URL('./index.html',self.registration.scope).href;
+self.addEventListener('install',e=>{e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.add(new Request(SHELL,{cache:'reload'}));await self.skipWaiting()})())});
+self.addEventListener('activate',e=>{e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('maru-toto-shell-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})())});
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope))return;if(e.request.mode!=='navigate')return;e.respondWith((async()=>{try{const r=await fetch(e.request,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const c=await caches.open(CACHE);await c.put(SHELL,r.clone());return r}catch(err){return (await caches.match(SHELL))||new Response('인터넷에 연결하여 MARU TOTO를 다시 열어 주세요.',{status:503,headers:{'Content-Type':'text/plain;charset=utf-8'}})}})())});
