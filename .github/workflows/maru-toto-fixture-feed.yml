@@ -1,0 +1,78 @@
+name: MARU TOTO public fixture feed
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13,43 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: maru-toto-fixture-feed
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4
+      - name: Read permitted public fixture page
+        run: |
+          python - <<'PY'
+          import re,json,datetime,pathlib,urllib.request,urllib.robotparser
+          from bs4 import BeautifulSoup
+          url='https://v1.zentoto.com/proto/game'
+          ua='MARU-TOTO public data reader'
+          out=pathlib.Path('maru-toto-public-cache/proto.json')
+          out.parent.mkdir(exist_ok=True)
+          now=datetime.datetime.now(datetime.timezone.utc)
+          old={}
+          if out.exists():
+              try: old=json.loads(out.read_text())
+              except ValueError: pass
+          try:
+              robots=urllib.robotparser.RobotFileParser('https://v1.zentoto.com/robots.txt')
+              robots.read()
+              if not robots.can_fetch(ua,url): raise ValueError('robots.txt disallows access')
+              req=urllib.request.Request(url,headers={'User-Agent':ua})
+              with urllib.request.urlopen(req,timeout=25) as r: raw=r.read(12000001)
+              if len(raw)>12000000: raise ValueError('response too large')
+              soup=BeautifulSoup(raw,'html.parser')
+              for n in soup(['script','style','noscript']): n.decompose()
+              t=' '.join(soup.stripped_strings)
+              title=soup.title.get_text(' ',strip=True) if soup.title else ''
+              roundm=re.search(r'프로토\s*(\d{6})\s*회차',title+' '+t[:5000])
+              if not roundm: raise ValueError('round not identified')
+              roundid=roundm.group(1)
+              pat=r'(\d{4}-\d{2}-\d{2})\s*\([월화수목금토일]\)\s*(\d{2}:\d{2})\s+(\d{1,5})\s+경기전\s+((?:W\s+D\s+L|W\s+L|U\s+O))\s+(.{1,120}?)\s+VS\s+(.{1,120}?)\s*배당[율률]\s+(\d+\.\d+)\s+(\d+\.\d+|-)\s+(\d+\.\d+)'
+              def parse(t):
+                  rows=[]
+                  for d,h,no,labels,home,away,o1,o2,o3 in re.findall(pat,t):
+                      if re.search(r'\d{4}-\d{2}-\d{2}|배당[율률]|경기전',home+' '+away): continue
+                      dt=datetime.datetime.fromisoformat(d+'T'+h+'+09:00')
+                      if dt<=now or dt>now+datetime.timedelta(days=8): continue
+                      odds=[float(o1),None if o2=='-' else float(o2),float(o3)]
+                      if any(x is not None and not 1<x<=1000 for x in odds): continue
+                      line=re.search(r'\s*\((H[+-]\d+(?:\.\d+)?|U/O\d+(?:\.\d+)?)\)$',home)
+                      market='handicap' if line and line[1].startswith('H') else 'uo' if line and line[1].startswith('U/O') else 'normal' if o2!='-' else 'unclassified'
+                      # Two-outcome W/L without a line can be SUM or a normal two-way market.
+                      # Do not infer the type from odds.
+                      rows.append(dict(no=no,home=home[:100],away=away[:100],kickoff=dt.isoformat(),market=market,line=line[1] if line else '',odds=odds,labels=labels.split(),round=roundid))
+                  return list({r['no']:r for r in rows}.values())
+              rows=parse(t)
+              if not rows: raise ValueError('no unambiguous future rows; check source layout')
+              if len(rows)<10 and len(old.get('rows',[]))>30 and old.get('round')==roundid: raise ValueError('partial result; prior snapshot kept')
+              old=dict(round=roundid,source=url,rows=rows,last_success=now.isoformat(),last_attempt=now.isoformat(),state='ok',coverage='public pre-match rows; market ambiguous rows flagged')
+          except Exception as e:
+              old.update(source=url,last_attempt=now.isoformat(),state='error',error=str(e)[:250])
+          out.write_text(json.dumps(old,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit cache only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add maru-toto-public-cache/proto.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public fixture snapshot"
+            git pull --rebase
+            git push
+          fi
