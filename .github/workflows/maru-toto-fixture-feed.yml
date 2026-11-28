@@ -5,6 +5,7 @@ on:
     paths:
       - 'scripts/maru_toto_public_feed33.py'
       - '.github/workflows/maru-toto-fixture-feed.yml'
+      - 'scripts/maru_toto_calendar34.py'
   schedule:
     - cron: '13,43 * * * *'
 permissions:
@@ -21,11 +22,13 @@ jobs:
       - run: pip install beautifulsoup4
       - run: python -m py_compile scripts/maru_toto_public_feed33.py
       - run: python scripts/maru_toto_public_feed33.py
+      - run: python -m py_compile scripts/maru_toto_calendar34.py
+      - run: python scripts/maru_toto_calendar34.py
       - name: Commit cache only
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add maru-toto-public-cache/feed33.json
+          git add maru-toto-public-cache/feed33.json maru-toto-public-cache/calendar34.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public fixture and WDL snapshot"
             git pull --rebase
