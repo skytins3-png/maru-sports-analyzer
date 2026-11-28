@@ -1,0 +1,58 @@
+name: MARU TOTO standalone APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'maru-toto-android/**'
+      - '.github/workflows/maru-toto-android.yml'
+permissions:
+  contents: write
+concurrency:
+  group: maru-toto-apk
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build standalone Android package
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          bt="$(find "$sdk/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)"
+          jar="$sdk/platforms/android-35/android.jar"
+          if [ ! -f "$jar" ]; then jar="$(find "$sdk/platforms" -name android.jar | sort -V | tail -1)"; fi
+          test -f "$jar"
+          mkdir -p build/res/drawable build/assets build/classes build/dex
+          cp maru-toto-webapp/index.html build/assets/index.html
+          cat > build/res/drawable/maru_icon.xml <<'XML'
+          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108"><path android:fillColor="#102D51" android:pathData="M0,0H108V108H0Z"/><path android:fillColor="#FFFFFF" android:pathData="M54,19A35,35 0,1 1,53.99 19Z"/><path android:fillColor="#102D51" android:pathData="M54,39L68,49L63,66L45,66L40,49Z M54,19L65,30L43,30Z M21,43L36,48L29,62Z M87,43L72,48L79,62Z M33,81L42,69L47,87Z M75,81L66,69L61,87Z"/></vector>
+          XML
+          "$bt/aapt2" compile --dir build/res -o build/res.zip
+          "$bt/aapt2" link -I "$jar" --manifest maru-toto-android/AndroidManifest.xml -A build/assets -o build/unsigned.apk build/res.zip
+          javac -source 8 -target 8 -encoding UTF-8 -classpath "$jar" -d build/classes maru-toto-android/MainActivity.java
+          "$bt/d8" --min-api 29 --lib "$jar" --output build/dex $(find build/classes -name '*.class')
+          (cd build/dex && zip -q ../unsigned.apk classes.dex)
+          "$bt/zipalign" -f 4 build/unsigned.apk build/aligned.apk
+          PASS="$(openssl rand -hex 24)"
+          keytool -genkeypair -keystore build/signing.p12 -storetype PKCS12 -storepass "$PASS" -keypass "$PASS" -alias maru -dname "CN=MARU TOTO" -keyalg RSA -keysize 2048 -validity 10000
+          "$bt/apksigner" sign --ks build/signing.p12 --ks-pass "pass:$PASS" --key-pass "pass:$PASS" --out build/MARU_TOTO.apk build/aligned.apk
+          "$bt/apksigner" verify --verbose build/MARU_TOTO.apk
+          "$bt/aapt" dump badging build/MARU_TOTO.apk | head -20
+          rm build/signing.p12
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MARU-TOTO-APK
+          path: build/MARU_TOTO.apk
+      - name: Publish first installer without replacing its signature
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view maru-toto-android-v1 >/dev/null 2>&1; then
+            echo "Existing signed installer retained. App content updates independently."
+          else
+            gh release create maru-toto-android-v1 build/MARU_TOTO.apk --title "MARU TOTO Android 1.0" --notes "Standalone Android launcher. The program content refreshes from the repository; the installed APK shell does not silently reinstall."
+          fi
