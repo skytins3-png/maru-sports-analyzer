@@ -16,7 +16,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - run: pip install beautifulsoup4
@@ -24,6 +24,16 @@ jobs:
       - run: python scripts/maru_toto_public_feed33.py
       - run: python -m py_compile scripts/maru_toto_calendar34.py
       - run: python scripts/maru_toto_calendar34.py
+      - name: Check collected sources
+        run: |
+          python - <<'PY'
+          import json
+          f=json.load(open('maru-toto-public-cache/feed33.json'))
+          for k,g in f.get('games',{}).items():
+              print(k,g.get('state'),len(g.get('rows',[])),g.get('last_success'),g.get('error',''))
+          c=json.load(open('maru-toto-public-cache/calendar34.json'))
+          print('calendar',c.get('state'),len(c.get('rounds',[])),c.get('error',''))
+          PY
       - name: Commit cache only
         run: |
           git config user.name 'github-actions[bot]'
