@@ -1,0 +1,36 @@
+name: MARU independent history archive
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 6 * * *'
+  push:
+    paths:
+      - 'scripts/maru_history_model.cjs'
+      - 'scripts/maru_history_sync.cjs'
+      - '.github/workflows/maru-history.yml'
+permissions:
+  contents: write
+concurrency:
+  group: maru-history
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/maru_history_model.cjs && node --check scripts/maru_history_sync.cjs
+      - run: node scripts/maru_history_sync.cjs
+      - name: Persist historical archive and forecast ledger
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add maru-history/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update independent MARU history and forecast ledger'
+            git pull --rebase
+            git push
+          fi
