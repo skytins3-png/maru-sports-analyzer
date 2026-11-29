@@ -50,6 +50,34 @@ def proto_rows(soup,now):
         if no in rows and rows[no]!=row: raise ValueError("conflicting duplicate number")
         rows[no]=row
     return sorted(rows.values(),key=lambda r:int(r["no"]))
+
+# Full-time metadata is only accepted from the same explicitly numbered round.
+LEAGUES={"EPL":"E0","잉글랜드 프리미어리그":"E0","라리가":"SP1","스페인 라리가":"SP1","분데스리":"D1","독일 분데스리가":"D1","세리에A":"I1","이탈리아 세리에A":"I1","프랑스 리그1":"F1","리그1":"F1"}
+def full_time_metadata(soup,rows):
+    by={}
+    for tr in soup.find_all("tr"):
+        c=cells(tr)
+        if len(c)<7: continue
+        n=re.fullmatch(r"(\d{1,5})(?:\s+\d+)?",c[0])
+        if not n: continue
+        date=re.fullmatch(r"(\d{2})-(\d{2})\s*\(\s*(\d{2}:\d{2})\s*\)",c[2])
+        if not date: continue
+        league=LEAGUES.get(c[1])
+        period=c[4]
+        market=c[5]
+        key=n[1]
+        value=(date[1]+"-"+date[2]+" "+date[3],league,period,market)
+        if key in by and by[key]!=value: by[key]=None
+        else: by[key]=value
+    for r in rows:
+        v=by.get(r["no"])
+        if not v: continue
+        day=dt.datetime.fromisoformat(r["kickoff"]).strftime("%m-%d %H:%M")
+        expected={"normal":"일반","handicap":r["line"],"uo":r["line"],"sum":"홀/짝"}[r["market"]]
+        if v[0]==day and v[1] and v[2]=="풀타임" and v[3]==expected:
+            r.update(period="full",league=v[1],sport="football")
+    return rows
+
 def wdl_rows(soup,now):
     txt=" ".join(soup.stripped_strings)
     m=re.search(r"발행\s*기간\s*(\d{4}-\d{2}-\d{2})\s*\([ ]*(\d{2}:\d{2})[ ]*\)\s*~\s*(\d{4}-\d{2}-\d{2})\s*\([ ]*(\d{2}:\d{2})[ ]*\)",txt)
@@ -100,6 +128,10 @@ def run():
                     p=re.escape(d.strftime("%Y-%m-%d"))+r"\s*\([월화수목금토일]\)\s*"+re.escape(d.strftime("%H:%M"))+r"\s+"+re.escape(r["no"])+r"\s+경기전"
                     if re.search(p,t): matched.append(r)
                 if not matched: raise ValueError("cross-check failed")
+                try:
+                    full_time_metadata(page("https://www.zentoto.com/proto/"+m[1]),matched)
+                except Exception:
+                    pass  # Keep odds but never infer an unconfirmed period.
                 data=dict(round=m[1],rows=matched)
             else: data=wdl_rows(soup,now)
             out["games"][key]={**data,"state":"ok","source":source,"last_success":now.isoformat(),"last_attempt":now.isoformat()}
