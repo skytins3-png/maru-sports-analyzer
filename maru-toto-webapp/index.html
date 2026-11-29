@@ -227,7 +227,7 @@ function compose36(key,source,hasData,rows,reason,usable){
   if(hasData)copy.getContext('2d').drawImage(source,0,0);
   const sample=key==='wdl'?['승','무','패']:key==='proto'?['승','무','패']:key==='ou'?['언더','오버']:null;
   const showRows=(key==='wdl'||key==='proto')&&hasData&&usable&&Array.isArray(rows)?rows:[];
-  const guideRows=showRows.length?showRows.length:sample?1:0;
+  const guideRows=showRows.length?showRows.length:sample?1:2;
   const base=oldH||320;source.width=1080;source.height=base+335+guideRows*86+190;
   const c=source.getContext('2d');
   const rect=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
@@ -261,6 +261,20 @@ function compose36(key,source,hasData,rows,reason,usable){
   }else if(sample){
     rect(18,y,1044,80,'#fff');t('작성 예시 · 미선택',30,y+48,29,'#526779',true,340);
     sample.forEach((label,j)=>{let x=480+j*195;t(label,x-18,y+25,28,'#173b60',true,175);oval(x+5,y+55,false)});y+=86;
+  }else{
+    const fields={
+      record:['공식 기록 번호','공식 결과 선택지'],
+      match:['전반 홈 / 원정 득점','최종 홈 / 원정 득점'],
+      sd:['1경기 홈 / 원정 최종 득점','2경기 홈 / 원정 최종 득점'],
+      st:['1~3경기 번호 확인','각 경기 홈 / 원정 최종 득점'],
+      pd:['1·2경기 번호 확인','공식 스페셜+ 선택지'],
+      pt:['1~3경기 번호 확인','공식 스페셜+ 선택지'],
+      base:['게임 유형 / 경기번호','공식 기록 또는 점수 구간'],
+      basket:['게임 유형 / 경기번호','해당 전반·최종 점수 구간'],
+      volley:['경기 / 세트 번호','공식 세트 스코어·점수차'],
+      golf:['공식 선수 번호 / 라운드','공식 기록 선택지']
+    }[key]||['공식 경기번호','공식 선택지'];
+    for(let i=0;i<2;i++){rect(18,y,1044,80,'#fff');t(fields[i],30,y+46,30,'#173b60',true,720);oval(915,y+40,false);y+=86;}
   }
   t('● 모형 최고 확률 표시 / ○ 미선택 예시',28,y+48,26,'#526779');
   t('모형 확률은 당첨 보장이 아니며 실제 발매표가 아닙니다.',28,y+92,26,'#526779');
