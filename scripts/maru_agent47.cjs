@@ -1,7 +1,10 @@
 // Independent MARU learning agents: chronological tests, controlled model promotion.
 const names=['리그 기준','Elo 전력','최근 경기 흐름','포아송 득점','홈·원정 전력','기존 앙상블'];
+names.push('득점 중심 혼합','Elo·득점 혼합','최근 흐름 혼합','득점 강화','균형 보정','최근 흐름 강화');
+const weights48=[[0,.15,.15,.55,.15,0],[.05,.35,.10,.45,.05,0],[.10,.15,.35,.30,.10,0],[0,.10,.10,.80,0,0],[.15,.15,.15,.40,.15,0],[0,.20,.40,.20,.20,0]];
+function expand48(ps){return ps.concat(weights48.map(w=>norm([0,1,2].map(i=>w.reduce((s,v,j)=>s+v*ps[j][i],0)))))}
 const codes=['E0','SP1','D1','I1','F1'];
-const version='maru-agent-47';
+const version='maru-agent-48';
 const norm=p=>{let t=p.reduce((a,b)=>a+b,0);return p.map(v=>v/t)};
 const actual=r=>r.hg>r.ag?0:r.hg===r.ag?1:2;
 function engine(html){
@@ -14,34 +17,45 @@ function candidates(api,rows,h,a,cut){
  let hc=rs.filter(r=>r.home===h||r.away===h).length,ac=rs.filter(r=>r.home===a||r.away===a).length;if(Math.min(hc,ac)<4)continue;
  let v=api.probs(api.makeModel(rs),h,a);cs.push({v,w:[.5,.3,.2][i]});}
  if(!cs.length)return null;let total=cs.reduce((s,v)=>s+v.w,0);
- return names.map((_,j)=>norm([0,1,2].map(k=>cs.reduce((s,c)=>s+c.w*c.v.p[j][k],0)/total)));
+ return expand48(names.slice(0,6).map((_,j)=>norm([0,1,2].map(k=>cs.reduce((s,c)=>s+c.w*c.v.p[j][k],0)/total))));
 }
 function metric(rows,k){let n=rows.length,brier=0,logloss=0,correct=0;for(const r of rows){let p=r.p[k],a=r.actual;brier+=p.reduce((s,v,i)=>s+(v-Number(i===a))**2,0);logloss-=Math.log(Math.max(1e-9,p[a]));correct+=Number(p.indexOf(Math.max(...p))===a);}
  return {n,correct,accuracy:n?correct/n:null,brier:n?brier/n:null,logloss:n?logloss/n:null};}
+
+function scoreMarkets48(api,history,today,split){
+ const specs=[['핸디캡 -1',-1],['핸디캡 -2',-2],['언더오버 2.5',2.5],['홀짝',null]],out=specs.map(([name])=>({name,n:0,correct:0,brier:0,logloss:0}));
+ for(const l of codes){let rs=api.rolling38(history[l]||[],today,3);for(const r of rs){if(r.date<split)continue;let parts=[];for(let i=0;i<3;i++){let z=api.rolling38(rs,r.date,i+1);if(z.length<20||[r.home,r.away].some(t=>z.filter(v=>v.home===t||v.away===t).length<4))continue;let v=api.probs(api.makeModel(z),r.home,r.away);parts.push({w:[.5,.3,.2][i],lh:v.lh,la:v.la});}if(!parts.length)continue;let w=parts.reduce((s,v)=>s+v.w,0);
+ const dist=mu=>{let a=[Math.exp(-mu)];for(let i=1;i<=20;i++)a.push(a[i-1]*mu/i);return norm(a)};
+ for(let k=0;k<specs.length;k++){let line=specs[k][1],p=k<2?[0,0,0]:[0,0];let cat=(h,a)=>k<2?(h+line>a?0:h+line===a?1:2):k===2?(h+a<line?0:1):((h+a)%2?0:1);
+ for(const part of parts){let ph=dist(part.lh),pa=dist(part.la);for(let i=0;i<ph.length;i++)for(let j=0;j<pa.length;j++)p[cat(i,j)]+=part.w/w*ph[i]*pa[j];}let y=cat(r.hg,r.ag),o=out[k];o.n++;o.correct+=Number(p.indexOf(Math.max(...p))===y);o.brier+=p.reduce((s,v,i)=>s+(v-Number(i===y))**2,0);o.logloss-=Math.log(Math.max(1e-9,p[y]));}
+ }}
+ return out.map(v=>({...v,accuracy:v.n?v.correct/v.n:null,brier:v.n?v.brier/v.n:null,logloss:v.n?v.logloss/v.n:null}));
+}
+
 function train(api,history,today){
  const start=api.monthStart38(today,3);let records=0,source=[],tests=[];
  for(const l of codes){let rs=api.rolling38(history[l]||[],today,3);records+=rs.length;source.push({league:l,records:rs.length,last:rs.at(-1)?.date||null});for(const r of rs){let p=candidates(api,rs,r.home,r.away,r.date);if(p)tests.push({league:l,date:r.date,actual:actual(r),p});}}
  tests.sort((a,b)=>a.date.localeCompare(b.date));let split=tests[Math.floor(tests.length*.65)]?.date||today;
  let fit=tests.filter(r=>r.date<split),hold=tests.filter(r=>r.date>=split);
  let fitting=names.map((name,k)=>({name,k,...metric(fit,k)}));let validation=names.map((name,k)=>({name,k,...metric(hold,k)}));
- let challenger=fitting.filter(v=>v.n>=60).sort((a,b)=>a.brier-b.brier)[0]?.k??5,base=validation[5],test=validation[challenger];
+ let challenger=fitting.filter(v=>v.n>=60).sort((a,b)=>a.brier-b.brier||a.logloss-b.logloss)[0]?.k??5,base=validation[5],test=validation[challenger];
  let promoted=challenger!==5&&hold.length>=40&&test.brier<=base.brier-.005&&test.logloss<=base.logloss&&test.accuracy>=base.accuracy;
  let choice=promoted?challenger:5;
- return {version,today,start,records,source,split,fitCount:fit.length,holdoutCount:hold.length,choice,choiceName:names[choice],challenger,decision:promoted?'promoted':'baseline_retained',criteria:'>=60 fitting and >=40 holdout; Brier improves >=0.005; log loss and accuracy no worse; fixed candidate set',fitting,validation,baseline:base,selected:validation[choice]};
+ return {version,today,start,records,source,split,fitCount:fit.length,holdoutCount:hold.length,choice,choiceName:names[choice],challenger,decision:promoted?'promoted':'baseline_retained',criteria:'>=60 fitting and >=40 holdout; Brier improves >=0.005; log loss and accuracy no worse; 12 fixed candidate strategies; independent chronological holdout',marketValidation:scoreMarkets48(api,history,today,split),fitting,validation,baseline:base,selected:validation[choice]};
 }
 function localDay(ts,league){let zone=league==='E0'?'Europe/London':league==='SP1'?'Europe/Madrid':league==='D1'?'Europe/Berlin':league==='I1'?'Europe/Rome':'Europe/Paris';let p=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(ts));let f=k=>p.find(x=>x.type===k)?.value;return f('year')+'-'+f('month')+'-'+f('day');}
 function reconcile(api,history,feed,prior,report,now){
  let stamp=new Date(now).toISOString(),cut=report.today;let kept=new Map();
- for(const p of prior||[]){if(p.localDay>=report.start&&p.localDay<=cut||p.localDay>cut)kept.set(p.id,p);}
+ for(const p of prior||[]){if(p&&typeof p.id==='string'&&p.localDay>=report.start&&Date.parse(p.createdAt)<Date.parse(p.kickoff)&&Array.isArray(p.p)&&p.p.length===3)kept.set(p.id,p);}
  let saved=0,g=feed?.games?.proto,age=now-Date.parse(g?.last_success),fresh=g?.state==='ok'&&Number.isFinite(age)&&age>=-300000&&age<=90*60000;
  if(fresh)for(const r of g.rows||[]){if(r.market!=='normal'||r.period!=='full'||r.sport!=='football'||!codes.includes(r.league)||!Number.isFinite(Date.parse(r.kickoff))||Date.parse(r.kickoff)<=now)continue;
  let a=api.resolve(r.home,r.away,cut);if(!a||a[3]!==r.league)continue;let p=candidates(api,a[0],a[1],a[2],cut);if(!p)continue;
  let day=localDay(r.kickoff,r.league),id=[r.league,day,a[1],a[2]].join('|');
- if(kept.has(id))continue;kept.set(id,{id,league:r.league,localDay:day,home:a[1],away:a[2],kickoff:r.kickoff,createdAt:stamp,sourceAt:g.last_success,version,choice:report.choice,p:p[report.choice],baseline:p[5],state:'pending'});saved++;}
+ if(kept.has(id))continue;kept.set(id,{id,league:r.league,localDay:day,home:a[1],away:a[2],kickoff:r.kickoff,createdAt:stamp,sourceAt:g.last_success,version,choice:report.choice,p:p[report.choice],baseline:p[5],candidateProbabilities:p,market:'normal',state:'pending'});saved++;}
  let ledger=[...kept.values()];for(const f of ledger){if(f.state==='settled'||Date.parse(f.createdAt)>=Date.parse(f.kickoff)||now<=Date.parse(f.kickoff))continue;
  let found=(history[f.league]||[]).filter(r=>r.date===f.localDay&&r.home===f.home&&r.away===f.away);if(found.length!==1)continue;
  let r=found[0];f.state='settled';f.actual=actual(r);f.score=[r.hg,r.ag];f.settledAt=stamp;}
  let settled=ledger.filter(r=>r.state==='settled'&&Date.parse(r.createdAt)<Date.parse(r.kickoff)).map(r=>({actual:r.actual,p:[r.p,r.baseline]}));
  return {ledger,saved,settled:settled.length,pending:ledger.filter(r=>r.state==='pending').length,liveSelected:metric(settled,0),liveBaseline:metric(settled,1),fixtureFresh:fresh};
 }
-module.exports={engine,candidates,train,reconcile,metric,codes,names,version};
+module.exports={engine,candidates,train,reconcile,metric,codes,names,version,scoreMarkets48,expand48};
