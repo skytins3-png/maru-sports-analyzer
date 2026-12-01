@@ -2,9 +2,9 @@ name: MARU adaptive analysis agents
 on:
   workflow_dispatch:
   schedule:
-    - cron: '55 0,6,12,18 * * *'
+    - cron: '11,41 * * * *'
   workflow_run:
-    workflows: ["MARU TOTO public fixture feed", "MARU TOTO public results sync"]
+    workflows: ["MARU TOTO public fixture feed", "MARU TOTO public results sync", "MARU permitted source audit", "MARU basketball historical data"]
     types: [completed]
     branches: [main]
   push:
@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add maru-agents/
+          git add maru-agents/report.json maru-agents/ledger.json maru-agents/decisions.json
           if ! git diff --cached --quiet; then
             git commit -m "Update verified adaptive model and prospective ledger"
             git pull --rebase
