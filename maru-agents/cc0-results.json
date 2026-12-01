@@ -1,0 +1,1232 @@
+{
+  "source": "https://github.com/openfootball/football.json",
+  "license": "CC0-1.0",
+  "start": "2026-09-01",
+  "today": "2026-12-01",
+  "rows": [
+    {
+      "league": "SP1",
+      "date": "2026-09-03",
+      "home": "Real Sociedad de Fútbol",
+      "away": "RC Celta de Vigo",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-03",
+      "home": "Toulouse FC",
+      "away": "Lille OSC",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-04",
+      "home": "Ipswich Town FC",
+      "away": "Liverpool FC",
+      "hg": 0,
+      "ag": 2
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-04",
+      "home": "Real Betis Balompié",
+      "away": "Real Madrid CF",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-04",
+      "home": "VfB Stuttgart",
+      "away": "1. FC Köln",
+      "hg": 4,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-04",
+      "home": "Genoa CFC",
+      "away": "Como 1907",
+      "hg": 1,
+      "ag": 4
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-04",
+      "home": "Olympique Lyonnais",
+      "away": "AJ Auxerre",
+      "hg": 3,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-04",
+      "home": "Paris Saint-Germain FC",
+      "away": "AS Monaco FC",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-05",
+      "home": "Newcastle United FC",
+      "away": "AFC Bournemouth",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-05",
+      "home": "Nottingham Forest FC",
+      "away": "Tottenham Hotspur FC",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-05",
+      "home": "Manchester City FC",
+      "away": "Coventry City FC",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-05",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Leeds United FC",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-05",
+      "home": "Brentford FC",
+      "away": "Sunderland AFC",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-05",
+      "home": "Fulham FC",
+      "away": "Crystal Palace FC",
+      "hg": 2,
+      "ag": 3
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-05",
+      "home": "Hull City AFC",
+      "away": "Aston Villa FC",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-05",
+      "home": "Athletic Club",
+      "away": "Club Atlético de Madrid",
+      "hg": 3,
+      "ag": 0
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-05",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Real Racing Club de Santander",
+      "hg": 3,
+      "ag": 2
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-05",
+      "home": "Villarreal CF",
+      "away": "RC Deportivo La Coruña",
+      "hg": 2,
+      "ag": 3
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-05",
+      "home": "SV Werder Bremen",
+      "away": "RB Leipzig",
+      "hg": 3,
+      "ag": 1
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-05",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "Borussia Dortmund",
+      "hg": 2,
+      "ag": 3
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-05",
+      "home": "Bayer 04 Leverkusen",
+      "away": "1. FC Union Berlin",
+      "hg": 4,
+      "ag": 0
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-05",
+      "home": "Borussia Mönchengladbach",
+      "away": "SV 07 Elversberg",
+      "hg": 3,
+      "ag": 4
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-05",
+      "home": "SC Paderborn 07",
+      "away": "SC Freiburg",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-05",
+      "home": "FC Schalke 04",
+      "away": "FC Bayern München",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-05",
+      "home": "ACF Fiorentina",
+      "away": "Torino FC",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-05",
+      "home": "FC Internazionale Milano",
+      "away": "SSC Napoli",
+      "hg": 3,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-05",
+      "home": "AS Roma",
+      "away": "Atalanta BC",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-05",
+      "home": "Racing Club de Lens",
+      "away": "FC Lorient",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-05",
+      "home": "Le Havre AC",
+      "away": "Stade Brestois 29",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-05",
+      "home": "OGC Nice",
+      "away": "Le Mans FC",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-06",
+      "home": "Everton FC",
+      "away": "Manchester United FC",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-06",
+      "home": "Arsenal FC",
+      "away": "Chelsea FC",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-06",
+      "home": "Valencia CF",
+      "away": "FC Barcelona",
+      "hg": 0,
+      "ag": 5
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-06",
+      "home": "Deportivo Alavés",
+      "away": "CA Osasuna",
+      "hg": 5,
+      "ag": 2
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-06",
+      "home": "Málaga CF",
+      "away": "Levante UD",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-06",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Sevilla FC",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-06",
+      "home": "Hamburger SV",
+      "away": "1. FSV Mainz 05",
+      "hg": 0,
+      "ag": 5
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-06",
+      "home": "Eintracht Frankfurt",
+      "away": "FC Augsburg",
+      "hg": 1,
+      "ag": 4
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-06",
+      "home": "Parma Calcio 1913",
+      "away": "AC Monza",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-06",
+      "home": "Frosinone Calcio",
+      "away": "Venezia FC",
+      "hg": 3,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-06",
+      "home": "Bologna FC 1909",
+      "away": "US Sassuolo Calcio",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-06",
+      "home": "Juventus FC",
+      "away": "AC Milan",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-06",
+      "home": "ES Troyes AC",
+      "away": "RC Strasbourg Alsace",
+      "hg": 2,
+      "ag": 6
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-06",
+      "home": "Angers SCO",
+      "away": "Stade Rennais FC 1901",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-06",
+      "home": "Olympique de Marseille",
+      "away": "Paris FC",
+      "hg": 2,
+      "ag": 3
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-07",
+      "home": "Getafe CF",
+      "away": "RC Celta de Vigo",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-07",
+      "home": "Elche CF",
+      "away": "Real Sociedad de Fútbol",
+      "hg": 2,
+      "ag": 3
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-07",
+      "home": "Cagliari Calcio",
+      "away": "US Lecce",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-07",
+      "home": "Udinese Calcio",
+      "away": "SS Lazio",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-11",
+      "home": "Sevilla FC",
+      "away": "Valencia CF",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-11",
+      "home": "1. FC Union Berlin",
+      "away": "FC Schalke 04",
+      "hg": 1,
+      "ag": 3
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-11",
+      "home": "Venezia FC",
+      "away": "ACF Fiorentina",
+      "hg": 2,
+      "ag": 4
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-11",
+      "home": "Stade Rennais FC 1901",
+      "away": "Olympique de Marseille",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-12",
+      "home": "Crystal Palace FC",
+      "away": "Ipswich Town FC",
+      "hg": 2,
+      "ag": 3
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-12",
+      "home": "Liverpool FC",
+      "away": "Fulham FC",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-12",
+      "home": "Aston Villa FC",
+      "away": "Nottingham Forest FC",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-12",
+      "home": "AFC Bournemouth",
+      "away": "Brentford FC",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-12",
+      "home": "Chelsea FC",
+      "away": "Hull City AFC",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-12",
+      "home": "Tottenham Hotspur FC",
+      "away": "Everton FC",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-12",
+      "home": "Sunderland AFC",
+      "away": "Arsenal FC",
+      "hg": 0,
+      "ag": 2
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-12",
+      "home": "Real Racing Club de Santander",
+      "away": "Deportivo Alavés",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-12",
+      "home": "CA Osasuna",
+      "away": "RCD Espanyol de Barcelona",
+      "hg": 0,
+      "ag": 2
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-12",
+      "home": "Athletic Club",
+      "away": "Elche CF",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-12",
+      "home": "Real Madrid CF",
+      "away": "Rayo Vallecano de Madrid",
+      "hg": 4,
+      "ag": 1
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-12",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "VfB Stuttgart",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-12",
+      "home": "Borussia Dortmund",
+      "away": "SC Paderborn 07",
+      "hg": 3,
+      "ag": 0
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-12",
+      "home": "FC Augsburg",
+      "away": "Bayer 04 Leverkusen",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-12",
+      "home": "1. FSV Mainz 05",
+      "away": "Eintracht Frankfurt",
+      "hg": 1,
+      "ag": 3
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-12",
+      "home": "SC Freiburg",
+      "away": "Borussia Mönchengladbach",
+      "hg": 5,
+      "ag": 0
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-12",
+      "home": "1. FC Köln",
+      "away": "SV Werder Bremen",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-12",
+      "home": "Genoa CFC",
+      "away": "Frosinone Calcio",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-12",
+      "home": "SS Lazio",
+      "away": "AC Milan",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-12",
+      "home": "Atalanta BC",
+      "away": "Cagliari Calcio",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-12",
+      "home": "RC Strasbourg Alsace",
+      "away": "AS Monaco FC",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-12",
+      "home": "FC Lorient",
+      "away": "Toulouse FC",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-12",
+      "home": "AJ Auxerre",
+      "away": "OGC Nice",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-12",
+      "home": "Le Havre AC",
+      "away": "Angers SCO",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-12",
+      "home": "Paris FC",
+      "away": "Olympique Lyonnais",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-13",
+      "home": "Coventry City FC",
+      "away": "Brighton & Hove Albion FC",
+      "hg": 0,
+      "ag": 5
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-13",
+      "home": "Manchester United FC",
+      "away": "Manchester City FC",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-13",
+      "home": "RC Celta de Vigo",
+      "away": "Málaga CF",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-13",
+      "home": "Levante UD",
+      "away": "FC Barcelona",
+      "hg": 2,
+      "ag": 4
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-13",
+      "home": "Getafe CF",
+      "away": "RC Deportivo La Coruña",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-13",
+      "home": "Real Sociedad de Fútbol",
+      "away": "Club Atlético de Madrid",
+      "hg": 0,
+      "ag": 3
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-13",
+      "home": "RB Leipzig",
+      "away": "Hamburger SV",
+      "hg": 5,
+      "ag": 0
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-13",
+      "home": "SV 07 Elversberg",
+      "away": "FC Bayern München",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-13",
+      "home": "US Lecce",
+      "away": "AC Monza",
+      "hg": 3,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-13",
+      "home": "SSC Napoli",
+      "away": "Bologna FC 1909",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-13",
+      "home": "US Sassuolo Calcio",
+      "away": "Juventus FC",
+      "hg": 3,
+      "ag": 2
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-13",
+      "home": "Lille OSC",
+      "away": "ES Troyes AC",
+      "hg": 2,
+      "ag": 0
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-13",
+      "home": "Le Mans FC",
+      "away": "Racing Club de Lens",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-13",
+      "home": "Stade Brestois 29",
+      "away": "Paris Saint-Germain FC",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-14",
+      "home": "Leeds United FC",
+      "away": "Newcastle United FC",
+      "hg": 4,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-14",
+      "home": "Villarreal CF",
+      "away": "Real Betis Balompié",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-14",
+      "home": "Como 1907",
+      "away": "Parma Calcio 1913",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-14",
+      "home": "Torino FC",
+      "away": "AS Roma",
+      "hg": 0,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-14",
+      "home": "FC Internazionale Milano",
+      "away": "Udinese Calcio",
+      "hg": 5,
+      "ag": 3
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-15",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "RCD Espanyol de Barcelona",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-15",
+      "home": "Deportivo Alavés",
+      "away": "Valencia CF",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-15",
+      "home": "Elche CF",
+      "away": "Real Madrid CF",
+      "hg": 2,
+      "ag": 3
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-16",
+      "home": "RC Deportivo La Coruña",
+      "away": "Sevilla FC",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-16",
+      "home": "Club Atlético de Madrid",
+      "away": "CA Osasuna",
+      "hg": 4,
+      "ag": 0
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-16",
+      "home": "FC Barcelona",
+      "away": "Real Racing Club de Santander",
+      "hg": 7,
+      "ag": 2
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-17",
+      "home": "Real Betis Balompié",
+      "away": "Getafe CF",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-17",
+      "home": "Málaga CF",
+      "away": "Villarreal CF",
+      "hg": 1,
+      "ag": 3
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-18",
+      "home": "Brentford FC",
+      "away": "Chelsea FC",
+      "hg": 3,
+      "ag": 0
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-18",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Elche CF",
+      "hg": 1,
+      "ag": 3
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-18",
+      "home": "FC Bayern München",
+      "away": "1. FC Union Berlin",
+      "hg": 7,
+      "ag": 0
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-18",
+      "home": "AC Monza",
+      "away": "US Sassuolo Calcio",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-18",
+      "home": "AS Monaco FC",
+      "away": "Racing Club de Lens",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-19",
+      "home": "Tottenham Hotspur FC",
+      "away": "Aston Villa FC",
+      "hg": 2,
+      "ag": 3
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-19",
+      "home": "Everton FC",
+      "away": "Ipswich Town FC",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-19",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Arsenal FC",
+      "hg": 3,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-19",
+      "home": "Newcastle United FC",
+      "away": "Hull City AFC",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-19",
+      "home": "Nottingham Forest FC",
+      "away": "Coventry City FC",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-19",
+      "home": "CA Osasuna",
+      "away": "Rayo Vallecano de Madrid",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-19",
+      "home": "Athletic Club",
+      "away": "Deportivo Alavés",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-19",
+      "home": "RC Celta de Vigo",
+      "away": "Real Racing Club de Santander",
+      "hg": 5,
+      "ag": 0
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-19",
+      "home": "Sevilla FC",
+      "away": "FC Barcelona",
+      "hg": 1,
+      "ag": 3
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-19",
+      "home": "Hamburger SV",
+      "away": "1. FC Köln",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-19",
+      "home": "Borussia Mönchengladbach",
+      "away": "1. FSV Mainz 05",
+      "hg": 3,
+      "ag": 4
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-19",
+      "home": "SV Werder Bremen",
+      "away": "FC Augsburg",
+      "hg": 3,
+      "ag": 2
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-19",
+      "home": "Eintracht Frankfurt",
+      "away": "SC Freiburg",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-19",
+      "home": "VfB Stuttgart",
+      "away": "Borussia Dortmund",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-19",
+      "home": "Bologna FC 1909",
+      "away": "Torino FC",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-19",
+      "home": "Udinese Calcio",
+      "away": "Cagliari Calcio",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-19",
+      "home": "AS Roma",
+      "away": "FC Internazionale Milano",
+      "hg": 2,
+      "ag": 2
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-19",
+      "home": "Venezia FC",
+      "away": "SS Lazio",
+      "hg": 0,
+      "ag": 2
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-19",
+      "home": "Paris FC",
+      "away": "RC Strasbourg Alsace",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-19",
+      "home": "Le Mans FC",
+      "away": "FC Lorient",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-19",
+      "home": "Toulouse FC",
+      "away": "Le Havre AC",
+      "hg": 3,
+      "ag": 2
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-19",
+      "home": "Angers SCO",
+      "away": "ES Troyes AC",
+      "hg": 2,
+      "ag": 0
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-19",
+      "home": "Olympique Lyonnais",
+      "away": "Stade Rennais FC 1901",
+      "hg": 4,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-20",
+      "home": "AFC Bournemouth",
+      "away": "Liverpool FC",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-20",
+      "home": "Leeds United FC",
+      "away": "Crystal Palace FC",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-20",
+      "home": "Manchester City FC",
+      "away": "Sunderland AFC",
+      "hg": 5,
+      "ag": 3
+    },
+    {
+      "league": "E0",
+      "date": "2026-09-20",
+      "home": "Fulham FC",
+      "away": "Manchester United FC",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-20",
+      "home": "Getafe CF",
+      "away": "Málaga CF",
+      "hg": 1,
+      "ag": 0
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-20",
+      "home": "Club Atlético de Madrid",
+      "away": "Real Madrid CF",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-20",
+      "home": "RC Deportivo La Coruña",
+      "away": "Real Betis Balompié",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-20",
+      "home": "Villarreal CF",
+      "away": "Levante UD",
+      "hg": 3,
+      "ag": 1
+    },
+    {
+      "league": "SP1",
+      "date": "2026-09-20",
+      "home": "Valencia CF",
+      "away": "Real Sociedad de Fútbol",
+      "hg": 2,
+      "ag": 3
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-20",
+      "home": "Bayer 04 Leverkusen",
+      "away": "RB Leipzig",
+      "hg": 2,
+      "ag": 0
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-20",
+      "home": "FC Schalke 04",
+      "away": "SV 07 Elversberg",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "league": "D1",
+      "date": "2026-09-20",
+      "home": "SC Paderborn 07",
+      "away": "TSG 1899 Hoffenheim",
+      "hg": 3,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-20",
+      "home": "ACF Fiorentina",
+      "away": "SSC Napoli",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-20",
+      "home": "Frosinone Calcio",
+      "away": "Como 1907",
+      "hg": 2,
+      "ag": 0
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-20",
+      "home": "Parma Calcio 1913",
+      "away": "Genoa CFC",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-20",
+      "home": "Juventus FC",
+      "away": "Atalanta BC",
+      "hg": 2,
+      "ag": 0
+    },
+    {
+      "league": "I1",
+      "date": "2026-09-20",
+      "home": "AC Milan",
+      "away": "US Lecce",
+      "hg": 3,
+      "ag": 0
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-20",
+      "home": "AJ Auxerre",
+      "away": "Stade Brestois 29",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-20",
+      "home": "OGC Nice",
+      "away": "Lille OSC",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "league": "F1",
+      "date": "2026-09-20",
+      "home": "Olympique de Marseille",
+      "away": "Paris Saint-Germain FC",
+      "hg": 1,
+      "ag": 2
+    }
+  ]
+}
