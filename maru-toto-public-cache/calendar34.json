@@ -1,8 +1,8 @@
 {
-  "state": "ok",
+  "state": "error",
   "source": "https://todaylotto.kr/toto/games",
   "last_success": "2026-12-01T08:23:26.233414+09:00",
-  "last_attempt": "2026-12-01T08:23:26.233414+09:00",
+  "last_attempt": "2026-12-01T09:58:30.799781+09:00",
   "rounds": [
     {
       "category": "농구토토",
@@ -114,5 +114,6 @@
         }
       ]
     }
-  ]
+  ],
+  "error": "The read operation timed out"
 }
