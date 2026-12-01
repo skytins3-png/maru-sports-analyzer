@@ -1,5 +1,5 @@
 {
-  "last_attempt": "2026-12-01T10:29:42.315886+09:00",
+  "last_attempt": "2026-12-01T10:36:39.934229+09:00",
   "games": {
     "proto": {
       "round": "260142",
@@ -1010,8 +1010,8 @@
       ],
       "state": "ok",
       "source": "https://www.zentoto.com/proto/mixer",
-      "last_success": "2026-12-01T10:29:42.315886+09:00",
-      "last_attempt": "2026-12-01T10:29:42.315886+09:00"
+      "last_success": "2026-12-01T10:36:39.934229+09:00",
+      "last_attempt": "2026-12-01T10:36:39.934229+09:00"
     },
     "wdl": {
       "round": "260072",
@@ -1161,7 +1161,7 @@
       "state": "error",
       "source": "https://www.zentoto.com/toto/soccer",
       "last_success": "2026-11-28T21:22:20.687724+09:00",
-      "last_attempt": "2026-12-01T10:29:42.315886+09:00",
+      "last_attempt": "2026-12-01T10:36:39.934229+09:00",
       "error": "round closed or not yet open"
     }
   }
