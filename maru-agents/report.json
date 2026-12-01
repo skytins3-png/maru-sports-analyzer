@@ -1,0 +1,193 @@
+{
+  "version": "maru-agent-47",
+  "today": "2026-12-01",
+  "start": "2026-09-01",
+  "records": 451,
+  "source": [
+    {
+      "league": "E0",
+      "records": 90,
+      "last": "2026-11-23"
+    },
+    {
+      "league": "SP1",
+      "records": 99,
+      "last": "2026-11-23"
+    },
+    {
+      "league": "D1",
+      "records": 81,
+      "last": "2026-11-22"
+    },
+    {
+      "league": "I1",
+      "records": 100,
+      "last": "2026-11-23"
+    },
+    {
+      "league": "F1",
+      "records": 81,
+      "last": "2026-11-22"
+    }
+  ],
+  "split": "2026-11-07",
+  "fitCount": 167,
+  "holdoutCount": 91,
+  "choice": 3,
+  "choiceName": "포아송 득점",
+  "challenger": 3,
+  "decision": "promoted",
+  "criteria": ">=60 fitting and >=40 holdout; Brier improves >=0.005; log loss and accuracy no worse; fixed candidate set",
+  "fitting": [
+    {
+      "name": "리그 기준",
+      "k": 0,
+      "n": 167,
+      "correct": 79,
+      "accuracy": 0.47305389221556887,
+      "brier": 0.641064484037119,
+      "logloss": 1.0604099999002403
+    },
+    {
+      "name": "Elo 전력",
+      "k": 1,
+      "n": 167,
+      "correct": 87,
+      "accuracy": 0.5209580838323353,
+      "brier": 0.6194099773677826,
+      "logloss": 1.031777898537882
+    },
+    {
+      "name": "최근 경기 흐름",
+      "k": 2,
+      "n": 167,
+      "correct": 85,
+      "accuracy": 0.5089820359281437,
+      "brier": 0.6257639060721533,
+      "logloss": 1.0396400347048347
+    },
+    {
+      "name": "포아송 득점",
+      "k": 3,
+      "n": 167,
+      "correct": 86,
+      "accuracy": 0.5149700598802395,
+      "brier": 0.596192947349764,
+      "logloss": 0.996676758679085
+    },
+    {
+      "name": "홈·원정 전력",
+      "k": 4,
+      "n": 167,
+      "correct": 79,
+      "accuracy": 0.47305389221556887,
+      "brier": 0.637347096128039,
+      "logloss": 1.0554907089773622
+    },
+    {
+      "name": "기존 앙상블",
+      "k": 5,
+      "n": 167,
+      "correct": 86,
+      "accuracy": 0.5149700598802395,
+      "brier": 0.6081072979952626,
+      "logloss": 1.014562751951653
+    }
+  ],
+  "validation": [
+    {
+      "name": "리그 기준",
+      "k": 0,
+      "n": 91,
+      "correct": 40,
+      "accuracy": 0.43956043956043955,
+      "brier": 0.6641316089768056,
+      "logloss": 1.0941908725515237
+    },
+    {
+      "name": "Elo 전력",
+      "k": 1,
+      "n": 91,
+      "correct": 43,
+      "accuracy": 0.4725274725274725,
+      "brier": 0.6259376461117212,
+      "logloss": 1.0443110323415359
+    },
+    {
+      "name": "최근 경기 흐름",
+      "k": 2,
+      "n": 91,
+      "correct": 52,
+      "accuracy": 0.5714285714285714,
+      "brier": 0.6169782808100989,
+      "logloss": 1.0280370375887276
+    },
+    {
+      "name": "포아송 득점",
+      "k": 3,
+      "n": 91,
+      "correct": 45,
+      "accuracy": 0.4945054945054945,
+      "brier": 0.5935031102268925,
+      "logloss": 0.9952085456646705
+    },
+    {
+      "name": "홈·원정 전력",
+      "k": 4,
+      "n": 91,
+      "correct": 40,
+      "accuracy": 0.43956043956043955,
+      "brier": 0.6350054675346675,
+      "logloss": 1.0538667307836447
+    },
+    {
+      "name": "기존 앙상블",
+      "k": 5,
+      "n": 91,
+      "correct": 45,
+      "accuracy": 0.4945054945054945,
+      "brier": 0.60786811384058,
+      "logloss": 1.0159351644961832
+    }
+  ],
+  "baseline": {
+    "name": "기존 앙상블",
+    "k": 5,
+    "n": 91,
+    "correct": 45,
+    "accuracy": 0.4945054945054945,
+    "brier": 0.60786811384058,
+    "logloss": 1.0159351644961832
+  },
+  "selected": {
+    "name": "포아송 득점",
+    "k": 3,
+    "n": 91,
+    "correct": 45,
+    "accuracy": 0.4945054945054945,
+    "brier": 0.5935031102268925,
+    "logloss": 0.9952085456646705
+  },
+  "updated": "2026-12-01T01:23:20.552Z",
+  "live": {
+    "saved": 1,
+    "settled": 0,
+    "pending": 1,
+    "liveSelected": {
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "brier": null,
+      "logloss": null
+    },
+    "liveBaseline": {
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "brier": null,
+      "logloss": null
+    },
+    "fixtureFresh": true
+  },
+  "sourcesPolicy": "Only existing cache, no new restricted site scraping. CC0 source monitored separately."
+}
