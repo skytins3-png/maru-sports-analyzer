@@ -55,7 +55,7 @@
       "correct": 87,
       "accuracy": 0.5209580838323353,
       "brier": 0.6194099773677826,
-      "logloss": 1.031777898537882
+      "logloss": 1.0317778985378823
     },
     {
       "name": "최근 경기 흐름",
@@ -73,7 +73,7 @@
       "correct": 86,
       "accuracy": 0.5149700598802395,
       "brier": 0.596192947349764,
-      "logloss": 0.996676758679085
+      "logloss": 0.9966767586790852
     },
     {
       "name": "홈·원정 전력",
@@ -168,9 +168,9 @@
     "brier": 0.5935031102268925,
     "logloss": 0.9952085456646705
   },
-  "updated": "2026-12-01T01:27:49.000Z",
+  "updated": "2026-12-01T01:28:57.762Z",
   "live": {
-    "saved": 1,
+    "saved": 0,
     "settled": 0,
     "pending": 1,
     "liveSelected": {
@@ -189,5 +189,5 @@
     },
     "fixtureFresh": true
   },
-  "sourcesPolicy": "Existing personal-use cache only; check permissions before additional collection"
+  "sourcesPolicy": "Existing personal-use cache only; no new restricted source scraping"
 }

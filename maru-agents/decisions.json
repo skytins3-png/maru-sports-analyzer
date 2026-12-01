@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "today": "2026-12-01",
+      "choice": 3,
+      "decision": "promoted",
+      "selected": {
+        "name": "포아송 득점",
+        "k": 3,
+        "n": 91,
+        "correct": 45,
+        "accuracy": 0.4945054945054945,
+        "brier": 0.5935031102268925,
+        "logloss": 0.9952085456646705
+      },
+      "baseline": {
+        "name": "기존 앙상블",
+        "k": 5,
+        "n": 91,
+        "correct": 45,
+        "accuracy": 0.4945054945054945,
+        "brier": 0.60786811384058,
+        "logloss": 1.0159351644961832
+      },
+      "live": {
+        "saved": 0,
+        "settled": 0,
+        "pending": 1,
+        "liveSelected": {
+          "n": 0,
+          "correct": 0,
+          "accuracy": null,
+          "brier": null,
+          "logloss": null
+        },
+        "liveBaseline": {
+          "n": 0,
+          "correct": 0,
+          "accuracy": null,
+          "brier": null,
+          "logloss": null
+        },
+        "fixtureFresh": true
+      },
+      "updated": "2026-12-01T01:28:57.762Z"
+    }
+  ]
+}
