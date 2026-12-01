@@ -1,0 +1,43 @@
+name: MARU adaptive analysis agents
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '55 0,6,12,18 * * *'
+  workflow_run:
+    workflows: ["MARU TOTO public fixture feed", "MARU TOTO public results sync"]
+    types: [completed]
+    branches: [main]
+  push:
+    paths:
+      - 'scripts/maru_agent47.cjs'
+      - 'scripts/maru_agent_sync47.cjs'
+      - '.github/workflows/maru-agents.yml'
+permissions:
+  contents: write
+concurrency:
+  group: maru-adaptive-agents
+  cancel-in-progress: false
+jobs:
+  learn:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/maru_agent47.cjs && node --check scripts/maru_agent_sync47.cjs
+      - run: node scripts/maru_agent_sync47.cjs
+      - name: Store agent decisions and pre-match records
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add maru-agents/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update verified adaptive model and prospective ledger"
+            git pull --rebase
+            git push
+          fi
