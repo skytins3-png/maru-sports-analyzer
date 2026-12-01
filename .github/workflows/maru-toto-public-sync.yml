@@ -2,7 +2,7 @@ name: MARU TOTO public results sync
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 6 * * 1,4'
 permissions:
   contents: write
 concurrency:
@@ -26,6 +26,13 @@ jobs:
           meta=base/'status.json'
           try: state=json.loads(meta.read_text())
           except (FileNotFoundError, ValueError): state={}
+          previous=state.get('last_attempt')
+          if previous:
+              try:
+                  if now-datetime.datetime.fromisoformat(previous)<datetime.timedelta(hours=72):
+                      print('Skip: permitted light download interval')
+                      raise SystemExit(0)
+              except ValueError: pass
           items=state.get('leagues',{})
           success=0
           for code in ['E0','SP1','D1','I1','F1']:
