@@ -322,9 +322,9 @@
             "logloss": null
           }
         ],
-        "fixtureFresh": true
+        "fixtureFresh": false
       },
-      "updated": "2026-12-01T21:17:30.565Z"
+      "updated": "2026-12-02T00:06:22.949Z"
     }
   ]
 }
