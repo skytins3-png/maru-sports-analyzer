@@ -1,7 +1,7 @@
 {
   "version": "maru-agent-48",
-  "today": "2026-12-02",
-  "start": "2026-09-02",
+  "today": "2026-12-03",
+  "start": "2026-09-03",
   "records": 451,
   "source": [
     {
@@ -336,9 +336,9 @@
     "brier": 0.5935031102268925,
     "logloss": 0.9952085456646705
   },
-  "updated": "2026-12-02T10:58:23.920Z",
+  "updated": "2026-12-03T05:24:44.843Z",
   "live": {
-    "saved": 4,
+    "saved": 0,
     "settled": 0,
     "pending": 5,
     "liveSelected": {
@@ -474,7 +474,7 @@
         "logloss": null
       }
     ],
-    "fixtureFresh": true
+    "fixtureFresh": false
   },
   "sourcesPolicy": "Existing personal-use cache only; no new restricted source scraping"
 }
