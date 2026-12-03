@@ -485,9 +485,9 @@
             "logloss": null
           }
         ],
-        "fixtureFresh": false
+        "fixtureFresh": true
       },
-      "updated": "2026-12-03T10:37:17.907Z"
+      "updated": "2026-12-03T13:21:21.077Z"
     }
   ]
 }
