@@ -336,11 +336,11 @@
     "brier": 0.6132940090901514,
     "logloss": 1.023428449743396
   },
-  "updated": "2026-12-04T06:47:59.138Z",
+  "updated": "2026-12-04T08:24:10.145Z",
   "live": {
-    "saved": 0,
+    "saved": 7,
     "settled": 5,
-    "pending": 0,
+    "pending": 7,
     "liveSelected": {
       "n": 5,
       "correct": 4,
@@ -474,7 +474,7 @@
         "logloss": 0.8274792906033042
       }
     ],
-    "fixtureFresh": false
+    "fixtureFresh": true
   },
   "sourcesPolicy": "Existing personal-use cache only; no new restricted source scraping"
 }
