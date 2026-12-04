@@ -21,7 +21,13 @@
         0.2430082561036283,
         0.2733467061753202
       ],
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        2,
+        0
+      ],
+      "settledAt": "2026-12-04T06:43:34.881Z"
     },
     {
       "id": "E0|2026-12-02|Liverpool|Sunderland",
@@ -112,7 +118,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        2,
+        1
+      ],
+      "settledAt": "2026-12-04T06:43:34.881Z"
     },
     {
       "id": "E0|2026-12-02|Man City|Leeds",
@@ -203,7 +215,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        2,
+        0
+      ],
+      "settledAt": "2026-12-04T06:43:34.881Z"
     },
     {
       "id": "E0|2026-12-02|Aston Villa|Everton",
@@ -294,7 +312,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        2,
+        1
+      ],
+      "settledAt": "2026-12-04T06:43:34.881Z"
     },
     {
       "id": "E0|2026-12-02|Brentford|Arsenal",
@@ -385,7 +409,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 1,
+      "score": [
+        1,
+        1
+      ],
+      "settledAt": "2026-12-04T06:43:34.881Z"
     }
   ]
 }
