@@ -1,25 +1,9 @@
 {
   "source": "https://github.com/openfootball/football.json",
   "license": "CC0-1.0",
-  "start": "2026-09-03",
-  "today": "2026-12-03",
+  "start": "2026-09-04",
+  "today": "2026-12-04",
   "rows": [
-    {
-      "league": "SP1",
-      "date": "2026-09-03",
-      "home": "Real Sociedad de Fútbol",
-      "away": "RC Celta de Vigo",
-      "hg": 0,
-      "ag": 0
-    },
-    {
-      "league": "F1",
-      "date": "2026-09-03",
-      "home": "Toulouse FC",
-      "away": "Lille OSC",
-      "hg": 0,
-      "ag": 1
-    },
     {
       "league": "E0",
       "date": "2026-09-04",
