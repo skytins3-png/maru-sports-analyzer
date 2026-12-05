@@ -1,5 +1,5 @@
 {
-  "last_attempt": "2026-12-06T02:10:52.490340+09:00",
+  "last_attempt": "2026-12-06T08:15:34.984816+09:00",
   "games": {
     "proto": {
       "round": "260144",
@@ -12,9 +12,9 @@
           "market": "normal",
           "line": "",
           "odds": [
-            2.25,
-            3.15,
-            2.5
+            2.32,
+            3.1,
+            2.45
           ]
         },
         {
@@ -25,9 +25,9 @@
           "market": "handicap",
           "line": "H-1.0",
           "odds": [
-            4.1,
+            4.55,
             3.95,
-            1.5
+            1.45
           ]
         },
         {
@@ -38,9 +38,9 @@
           "market": "uo",
           "line": "U/O3.5",
           "odds": [
-            1.35,
+            1.27,
             null,
-            2.45
+            2.76
           ]
         },
         {
@@ -116,9 +116,9 @@
           "market": "normal",
           "line": "",
           "odds": [
-            2.25,
+            2.45,
             null,
-            1.42
+            1.35
           ]
         },
         {
@@ -127,7 +127,7 @@
           "home": "디트로이트 피스톤스",
           "away": "보스턴 셀틱스",
           "market": "handicap",
-          "line": "H+3.5",
+          "line": "H+4.5",
           "odds": [
             1.79,
             null,
@@ -213,1010 +213,6 @@
           ]
         },
         {
-          "no": "7568",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "노팅엄 포리스트",
-          "away": "브라이턴&호브 앨비언",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            2.45,
-            3.3,
-            2.21
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7569",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "노팅엄 포리스트",
-          "away": "브라이턴&호브 앨비언",
-          "market": "handicap",
-          "line": "H+1.0",
-          "odds": [
-            1.48,
-            3.75,
-            4.55
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7570",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "노팅엄 포리스트",
-          "away": "브라이턴&호브 앨비언",
-          "market": "handicap",
-          "line": "H+2.0",
-          "odds": [
-            1.09,
-            6.5,
-            11.0
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7571",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "노팅엄 포리스트",
-          "away": "브라이턴&호브 앨비언",
-          "market": "uo",
-          "line": "U/O2.5",
-          "odds": [
-            1.84,
-            null,
-            1.65
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7572",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "노팅엄 포리스트",
-          "away": "브라이턴&호브 앨비언",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.81,
-            null,
-            1.79
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7573",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "비야레알",
-          "away": "레알 소시에다드",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.88,
-            3.65,
-            2.8
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7574",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "비야레알",
-          "away": "레알 소시에다드",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            3.3,
-            3.7,
-            1.7
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7575",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "비야레알",
-          "away": "레알 소시에다드",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.67,
-            null,
-            1.82
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7576",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "비야레알",
-          "away": "레알 소시에다드",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7577",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "프랑크푸르트",
-          "away": "베르더 브레멘",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.89,
-            3.7,
-            2.75
-          ],
-          "period": "full",
-          "league": "D1",
-          "sport": "football"
-        },
-        {
-          "no": "7578",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "프랑크푸르트",
-          "away": "베르더 브레멘",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            3.3,
-            3.85,
-            1.67
-          ],
-          "period": "full",
-          "league": "D1",
-          "sport": "football"
-        },
-        {
-          "no": "7579",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "프랑크푸르트",
-          "away": "베르더 브레멘",
-          "market": "handicap",
-          "line": "H-2.0",
-          "odds": [
-            6.5,
-            5.5,
-            1.21
-          ],
-          "period": "full",
-          "league": "D1",
-          "sport": "football"
-        },
-        {
-          "no": "7580",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "프랑크푸르트",
-          "away": "베르더 브레멘",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.65,
-            null,
-            1.84
-          ],
-          "period": "full",
-          "league": "D1",
-          "sport": "football"
-        },
-        {
-          "no": "7581",
-          "kickoff": "2026-12-06T02:30:00+09:00",
-          "home": "프랑크푸르트",
-          "away": "베르더 브레멘",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "D1",
-          "sport": "football"
-        },
-        {
-          "no": "7582",
-          "kickoff": "2026-12-06T02:45:00+09:00",
-          "home": "스파르타 로테르담",
-          "away": "NEC네이메헌",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            2.65,
-            3.75,
-            1.93
-          ]
-        },
-        {
-          "no": "7583",
-          "kickoff": "2026-12-06T02:45:00+09:00",
-          "home": "스파르타 로테르담",
-          "away": "NEC네이메헌",
-          "market": "handicap",
-          "line": "H+1.0",
-          "odds": [
-            1.64,
-            3.95,
-            3.35
-          ]
-        },
-        {
-          "no": "7584",
-          "kickoff": "2026-12-06T02:45:00+09:00",
-          "home": "스파르타 로테르담",
-          "away": "NEC네이메헌",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.68,
-            null,
-            1.8
-          ]
-        },
-        {
-          "no": "7585",
-          "kickoff": "2026-12-06T02:45:00+09:00",
-          "home": "스파르타 로테르담",
-          "away": "NEC네이메헌",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
-        {
-          "no": "7586",
-          "kickoff": "2026-12-06T04:00:00+09:00",
-          "home": "AZ알크마르",
-          "away": "PSV에인트호번",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            2.45,
-            3.7,
-            2.06
-          ]
-        },
-        {
-          "no": "7587",
-          "kickoff": "2026-12-06T04:00:00+09:00",
-          "home": "AZ알크마르",
-          "away": "PSV에인트호번",
-          "market": "handicap",
-          "line": "H+1.0",
-          "odds": [
-            1.5,
-            4.35,
-            3.75
-          ]
-        },
-        {
-          "no": "7588",
-          "kickoff": "2026-12-06T04:00:00+09:00",
-          "home": "AZ알크마르",
-          "away": "PSV에인트호번",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.79,
-            null,
-            1.69
-          ]
-        },
-        {
-          "no": "7589",
-          "kickoff": "2026-12-06T04:00:00+09:00",
-          "home": "AZ알크마르",
-          "away": "PSV에인트호번",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
-        {
-          "no": "7590",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "SSC나폴리",
-          "away": "US레체",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.22,
-            4.65,
-            7.8
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "7591",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "SSC나폴리",
-          "away": "US레체",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            1.8,
-            3.3,
-            3.3
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "7592",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "SSC나폴리",
-          "away": "US레체",
-          "market": "handicap",
-          "line": "H-2.0",
-          "odds": [
-            2.95,
-            3.65,
-            1.82
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "7593",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "SSC나폴리",
-          "away": "US레체",
-          "market": "handicap",
-          "line": "H-3.5",
-          "odds": [
-            5.32,
-            null,
-            1.04
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "7594",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "SSC나폴리",
-          "away": "US레체",
-          "market": "uo",
-          "line": "U/O2.5",
-          "odds": [
-            2.13,
-            null,
-            1.47
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "7595",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "SSC나폴리",
-          "away": "US레체",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "7596",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC랑스",
-          "away": "르아브르AC",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.25,
-            4.7,
-            6.7
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7597",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC랑스",
-          "away": "르아브르AC",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            1.8,
-            3.5,
-            3.1
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7598",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC랑스",
-          "away": "르아브르AC",
-          "market": "handicap",
-          "line": "H-2.0",
-          "odds": [
-            2.85,
-            3.85,
-            1.81
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7599",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC랑스",
-          "away": "르아브르AC",
-          "market": "handicap",
-          "line": "H-3.5",
-          "odds": [
-            5.08,
-            null,
-            1.05
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7600",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC랑스",
-          "away": "르아브르AC",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.6,
-            null,
-            1.91
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7601",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC랑스",
-          "away": "르아브르AC",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7602",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "AS모나코",
-          "away": "앙제SCO",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.16,
-            5.3,
-            8.9
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7603",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "AS모나코",
-          "away": "앙제SCO",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            1.61,
-            3.55,
-            3.85
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7604",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "AS모나코",
-          "away": "앙제SCO",
-          "market": "handicap",
-          "line": "H-2.0",
-          "odds": [
-            2.45,
-            3.6,
-            2.1
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7605",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "AS모나코",
-          "away": "앙제SCO",
-          "market": "handicap",
-          "line": "H-3.5",
-          "odds": [
-            4.16,
-            null,
-            1.1
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7606",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "AS모나코",
-          "away": "앙제SCO",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.56,
-            null,
-            1.97
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7607",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "AS모나코",
-          "away": "앙제SCO",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7608",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "파리FC",
-          "away": "르망FC",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.34,
-            4.2,
-            5.6
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7609",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "파리FC",
-          "away": "르망FC",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            2.07,
-            3.3,
-            2.65
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7610",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "파리FC",
-          "away": "르망FC",
-          "market": "handicap",
-          "line": "H-2.0",
-          "odds": [
-            3.6,
-            3.9,
-            1.59
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7611",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "파리FC",
-          "away": "르망FC",
-          "market": "handicap",
-          "line": "H-3.5",
-          "odds": [
-            6.28,
-            null,
-            1.01
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7612",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "파리FC",
-          "away": "르망FC",
-          "market": "uo",
-          "line": "U/O2.5",
-          "odds": [
-            2.18,
-            null,
-            1.45
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7613",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "파리FC",
-          "away": "르망FC",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7614",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC스트라스부르",
-          "away": "로리앙",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.9,
-            3.2,
-            3.1
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7615",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC스트라스부르",
-          "away": "로리앙",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            3.7,
-            3.4,
-            1.67
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7616",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC스트라스부르",
-          "away": "로리앙",
-          "market": "uo",
-          "line": "U/O2.5",
-          "odds": [
-            1.7,
-            null,
-            1.78
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7617",
-          "kickoff": "2026-12-06T04:45:00+09:00",
-          "home": "RC스트라스부르",
-          "away": "로리앙",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.81,
-            null,
-            1.79
-          ],
-          "period": "full",
-          "league": "F1",
-          "sport": "football"
-        },
-        {
-          "no": "7618",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "브렌트퍼드",
-          "away": "맨체스터 시티",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            2.8,
-            3.6,
-            1.89
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7619",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "브렌트퍼드",
-          "away": "맨체스터 시티",
-          "market": "handicap",
-          "line": "H+1.0",
-          "odds": [
-            1.67,
-            3.7,
-            3.4
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7620",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "브렌트퍼드",
-          "away": "맨체스터 시티",
-          "market": "handicap",
-          "line": "H+2.0",
-          "odds": [
-            1.19,
-            5.5,
-            7.1
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7621",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "브렌트퍼드",
-          "away": "맨체스터 시티",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.49,
-            null,
-            2.09
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7622",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "브렌트퍼드",
-          "away": "맨체스터 시티",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "7623",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "바르셀로나",
-          "away": "RC셀타데비고",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.09,
-            6.5,
-            11.0
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7624",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "바르셀로나",
-          "away": "RC셀타데비고",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            1.41,
-            4.4,
-            4.4
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7625",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "바르셀로나",
-          "away": "RC셀타데비고",
-          "market": "handicap",
-          "line": "H-2.0",
-          "odds": [
-            1.98,
-            4.0,
-            2.45
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7626",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "바르셀로나",
-          "away": "RC셀타데비고",
-          "market": "handicap",
-          "line": "H-3.5",
-          "odds": [
-            2.92,
-            null,
-            1.24
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7627",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "바르셀로나",
-          "away": "RC셀타데비고",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.82,
-            null,
-            1.67
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7628",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "바르셀로나",
-          "away": "RC셀타데비고",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "7629",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "포르튀나 시타르트",
-          "away": "PEC즈볼러",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.93,
-            3.4,
-            2.85
-          ]
-        },
-        {
-          "no": "7630",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "포르튀나 시타르트",
-          "away": "PEC즈볼러",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            3.6,
-            3.6,
-            1.65
-          ]
-        },
-        {
-          "no": "7631",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "포르튀나 시타르트",
-          "away": "PEC즈볼러",
-          "market": "uo",
-          "line": "U/O2.5",
-          "odds": [
-            2.03,
-            null,
-            1.52
-          ]
-        },
-        {
-          "no": "7632",
-          "kickoff": "2026-12-06T05:00:00+09:00",
-          "home": "포르튀나 시타르트",
-          "away": "PEC즈볼러",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
-        {
           "no": "7633",
           "kickoff": "2026-12-06T11:00:00+09:00",
           "home": "웰링턴 피닉스",
@@ -1224,9 +220,9 @@
           "market": "normal",
           "line": "",
           "odds": [
-            1.67,
-            3.7,
-            3.4
+            1.76,
+            3.5,
+            3.25
           ]
         },
         {
@@ -1237,9 +233,9 @@
           "market": "handicap",
           "line": "H-1.0",
           "odds": [
-            2.85,
-            3.5,
-            1.9
+            3.05,
+            3.55,
+            1.81
           ]
         },
         {
@@ -1266,6 +262,58 @@
             1.8,
             null,
             1.8
+          ]
+        },
+        {
+          "no": "7637",
+          "kickoff": "2026-12-06T13:00:00+09:00",
+          "home": "몬테디오 야마가타",
+          "away": "이와키FC",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            2.8,
+            3.3,
+            1.99
+          ]
+        },
+        {
+          "no": "7638",
+          "kickoff": "2026-12-06T13:00:00+09:00",
+          "home": "몬테디오 야마가타",
+          "away": "이와키FC",
+          "market": "handicap",
+          "line": "H+1.0",
+          "odds": [
+            1.6,
+            3.6,
+            3.85
+          ]
+        },
+        {
+          "no": "7639",
+          "kickoff": "2026-12-06T13:00:00+09:00",
+          "home": "몬테디오 야마가타",
+          "away": "이와키FC",
+          "market": "uo",
+          "line": "U/O2.5",
+          "odds": [
+            1.87,
+            null,
+            1.63
+          ]
+        },
+        {
+          "no": "7640",
+          "kickoff": "2026-12-06T13:00:00+09:00",
+          "home": "몬테디오 야마가타",
+          "away": "이와키FC",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.81,
+            null,
+            1.79
           ]
         },
         {
@@ -1312,6 +360,110 @@
           "kickoff": "2026-12-06T14:00:00+09:00",
           "home": "산프레체 히로시마",
           "away": "비셀 고베",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.8,
+            null,
+            1.8
+          ]
+        },
+        {
+          "no": "7645",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "베갈타 센다이",
+          "away": "쇼난 벨마레",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            1.61,
+            3.55,
+            3.85
+          ]
+        },
+        {
+          "no": "7646",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "베갈타 센다이",
+          "away": "쇼난 벨마레",
+          "market": "handicap",
+          "line": "H-1.0",
+          "odds": [
+            2.8,
+            3.3,
+            1.99
+          ]
+        },
+        {
+          "no": "7647",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "베갈타 센다이",
+          "away": "쇼난 벨마레",
+          "market": "uo",
+          "line": "U/O2.5",
+          "odds": [
+            1.95,
+            null,
+            1.57
+          ]
+        },
+        {
+          "no": "7648",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "베갈타 센다이",
+          "away": "쇼난 벨마레",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.81,
+            null,
+            1.79
+          ]
+        },
+        {
+          "no": "7649",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "카탈레 도야마",
+          "away": "RB오미야 아르디자",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            2.3,
+            3.7,
+            2.18
+          ]
+        },
+        {
+          "no": "7650",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "카탈레 도야마",
+          "away": "RB오미야 아르디자",
+          "market": "handicap",
+          "line": "H+1.0",
+          "odds": [
+            1.48,
+            4.15,
+            4.05
+          ]
+        },
+        {
+          "no": "7651",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "카탈레 도야마",
+          "away": "RB오미야 아르디자",
+          "market": "uo",
+          "line": "U/O3.5",
+          "odds": [
+            1.68,
+            null,
+            1.8
+          ]
+        },
+        {
+          "no": "7652",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "카탈레 도야마",
+          "away": "RB오미야 아르디자",
           "market": "sum",
           "line": "홀/짝",
           "odds": [
@@ -1633,6 +785,162 @@
           ]
         },
         {
+          "no": "7677",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "수원KT 소닉붐",
+          "away": "부산KCC 이지스",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            1.56,
+            null,
+            1.97
+          ]
+        },
+        {
+          "no": "7679",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "수원KT 소닉붐",
+          "away": "부산KCC 이지스",
+          "market": "handicap",
+          "line": "H-2.5",
+          "odds": [
+            1.76,
+            null,
+            1.72
+          ]
+        },
+        {
+          "no": "7680",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "수원KT 소닉붐",
+          "away": "부산KCC 이지스",
+          "market": "uo",
+          "line": "U/O174.5",
+          "odds": [
+            1.75,
+            null,
+            1.73
+          ]
+        },
+        {
+          "no": "7681",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "수원KT 소닉붐",
+          "away": "부산KCC 이지스",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.8,
+            null,
+            1.8
+          ]
+        },
+        {
+          "no": "7682",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "대구한국가스공사 페가수스",
+          "away": "서울삼성 썬더스",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            1.92,
+            null,
+            1.59
+          ]
+        },
+        {
+          "no": "7684",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "대구한국가스공사 페가수스",
+          "away": "서울삼성 썬더스",
+          "market": "handicap",
+          "line": "H+1.5",
+          "odds": [
+            1.79,
+            null,
+            1.69
+          ]
+        },
+        {
+          "no": "7685",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "대구한국가스공사 페가수스",
+          "away": "서울삼성 썬더스",
+          "market": "uo",
+          "line": "U/O162.5",
+          "odds": [
+            1.75,
+            null,
+            1.73
+          ]
+        },
+        {
+          "no": "7686",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "대구한국가스공사 페가수스",
+          "away": "서울삼성 썬더스",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.8,
+            null,
+            1.8
+          ]
+        },
+        {
+          "no": "7687",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "현대캐피탈 스카이워커스",
+          "away": "대한항공 점보스",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            1.48,
+            null,
+            2.11
+          ]
+        },
+        {
+          "no": "7688",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "현대캐피탈 스카이워커스",
+          "away": "대한항공 점보스",
+          "market": "handicap",
+          "line": "H-1.5",
+          "odds": [
+            2.03,
+            null,
+            1.52
+          ]
+        },
+        {
+          "no": "7689",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "현대캐피탈 스카이워커스",
+          "away": "대한항공 점보스",
+          "market": "uo",
+          "line": "U/O184.5",
+          "odds": [
+            1.74,
+            null,
+            1.74
+          ]
+        },
+        {
+          "no": "7690",
+          "kickoff": "2026-12-06T14:00:00+09:00",
+          "home": "현대캐피탈 스카이워커스",
+          "away": "대한항공 점보스",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.8,
+            null,
+            1.8
+          ]
+        },
+        {
           "no": "7691",
           "kickoff": "2026-12-06T15:00:00+09:00",
           "home": "시드니FC",
@@ -1728,6 +1036,58 @@
           "kickoff": "2026-12-06T15:00:00+09:00",
           "home": "감바 오사카",
           "away": "요코하마 F마리노스",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.81,
+            null,
+            1.79
+          ]
+        },
+        {
+          "no": "7699",
+          "kickoff": "2026-12-06T15:00:00+09:00",
+          "home": "FC이마바리",
+          "away": "오이타 트리니타",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            2.14,
+            3.15,
+            2.65
+          ]
+        },
+        {
+          "no": "7700",
+          "kickoff": "2026-12-06T15:00:00+09:00",
+          "home": "FC이마바리",
+          "away": "오이타 트리니타",
+          "market": "handicap",
+          "line": "H-1.0",
+          "odds": [
+            4.5,
+            3.6,
+            1.51
+          ]
+        },
+        {
+          "no": "7701",
+          "kickoff": "2026-12-06T15:00:00+09:00",
+          "home": "FC이마바리",
+          "away": "오이타 트리니타",
+          "market": "uo",
+          "line": "U/O2.5",
+          "odds": [
+            1.68,
+            null,
+            1.8
+          ]
+        },
+        {
+          "no": "7702",
+          "kickoff": "2026-12-06T15:00:00+09:00",
+          "home": "FC이마바리",
+          "away": "오이타 트리니타",
           "market": "sum",
           "line": "홀/짝",
           "odds": [
@@ -1838,6 +1198,162 @@
             1.81,
             null,
             1.79
+          ]
+        },
+        {
+          "no": "7711",
+          "kickoff": "2026-12-06T16:00:00+09:00",
+          "home": "신한은행 에스버드",
+          "away": "삼성생명 블루밍스",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            1.44,
+            null,
+            2.2
+          ]
+        },
+        {
+          "no": "7713",
+          "kickoff": "2026-12-06T16:00:00+09:00",
+          "home": "신한은행 에스버드",
+          "away": "삼성생명 블루밍스",
+          "market": "handicap",
+          "line": "H-3.5",
+          "odds": [
+            1.78,
+            null,
+            1.7
+          ]
+        },
+        {
+          "no": "7714",
+          "kickoff": "2026-12-06T16:00:00+09:00",
+          "home": "신한은행 에스버드",
+          "away": "삼성생명 블루밍스",
+          "market": "uo",
+          "line": "U/O133.5",
+          "odds": [
+            1.75,
+            null,
+            1.73
+          ]
+        },
+        {
+          "no": "7715",
+          "kickoff": "2026-12-06T16:00:00+09:00",
+          "home": "신한은행 에스버드",
+          "away": "삼성생명 블루밍스",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.8,
+            null,
+            1.8
+          ]
+        },
+        {
+          "no": "7716",
+          "kickoff": "2026-12-06T16:00:00+09:00",
+          "home": "한국도로공사 하이패스",
+          "away": "GS칼텍스 서울Kixx",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            1.7,
+            null,
+            1.78
+          ]
+        },
+        {
+          "no": "7717",
+          "kickoff": "2026-12-06T16:00:00+09:00",
+          "home": "한국도로공사 하이패스",
+          "away": "GS칼텍스 서울Kixx",
+          "market": "handicap",
+          "line": "H-1.5",
+          "odds": [
+            2.35,
+            null,
+            1.38
+          ]
+        },
+        {
+          "no": "7718",
+          "kickoff": "2026-12-06T16:00:00+09:00",
+          "home": "한국도로공사 하이패스",
+          "away": "GS칼텍스 서울Kixx",
+          "market": "uo",
+          "line": "U/O185.5",
+          "odds": [
+            1.74,
+            null,
+            1.74
+          ]
+        },
+        {
+          "no": "7719",
+          "kickoff": "2026-12-06T16:00:00+09:00",
+          "home": "한국도로공사 하이패스",
+          "away": "GS칼텍스 서울Kixx",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.8,
+            null,
+            1.8
+          ]
+        },
+        {
+          "no": "7720",
+          "kickoff": "2026-12-06T16:30:00+09:00",
+          "home": "원주DB 프로미",
+          "away": "울산현대모비스 피버스",
+          "market": "normal",
+          "line": "",
+          "odds": [
+            1.23,
+            null,
+            2.97
+          ]
+        },
+        {
+          "no": "7722",
+          "kickoff": "2026-12-06T16:30:00+09:00",
+          "home": "원주DB 프로미",
+          "away": "울산현대모비스 피버스",
+          "market": "handicap",
+          "line": "H-6.5",
+          "odds": [
+            1.73,
+            null,
+            1.75
+          ]
+        },
+        {
+          "no": "7723",
+          "kickoff": "2026-12-06T16:30:00+09:00",
+          "home": "원주DB 프로미",
+          "away": "울산현대모비스 피버스",
+          "market": "uo",
+          "line": "U/O175.5",
+          "odds": [
+            1.75,
+            null,
+            1.73
+          ]
+        },
+        {
+          "no": "7724",
+          "kickoff": "2026-12-06T16:30:00+09:00",
+          "home": "원주DB 프로미",
+          "away": "울산현대모비스 피버스",
+          "market": "sum",
+          "line": "홀/짝",
+          "odds": [
+            1.8,
+            null,
+            1.8
           ]
         },
         {
@@ -3406,9 +2922,9 @@
           "market": "normal",
           "line": "",
           "odds": [
-            2.9,
-            2.95,
-            2.09
+            2.23,
+            2.8,
+            2.8
           ]
         },
         {
@@ -3417,11 +2933,11 @@
           "home": "파흐타코르",
           "away": "트락토르",
           "market": "handicap",
-          "line": "H+1.0",
+          "line": "H-1.0",
           "odds": [
-            1.54,
-            3.4,
-            4.55
+            4.95,
+            3.5,
+            1.48
           ]
         },
         {
@@ -3432,9 +2948,9 @@
           "market": "uo",
           "line": "U/O2.5",
           "odds": [
-            1.46,
+            1.58,
             null,
-            2.15
+            1.94
           ]
         },
         {
@@ -3453,8 +2969,8 @@
       ],
       "state": "ok",
       "source": "https://www.zentoto.com/proto/mixer",
-      "last_success": "2026-12-06T02:10:52.490340+09:00",
-      "last_attempt": "2026-12-06T02:10:52.490340+09:00"
+      "last_success": "2026-12-06T08:15:34.984816+09:00",
+      "last_attempt": "2026-12-06T08:15:34.984816+09:00"
     },
     "wdl": {
       "round": "260073",
@@ -3604,7 +3120,7 @@
       "state": "error",
       "source": "https://www.zentoto.com/toto/soccer",
       "last_success": "2026-12-05T16:48:34.432405+09:00",
-      "last_attempt": "2026-12-06T02:10:52.490340+09:00",
+      "last_attempt": "2026-12-06T08:15:34.984816+09:00",
       "error": "round closed or not yet open"
     }
   }
