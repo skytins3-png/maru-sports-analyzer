@@ -1,57 +1,9 @@
 {
   "source": "https://github.com/openfootball/football.json",
   "license": "CC0-1.0",
-  "start": "2026-09-04",
-  "today": "2026-12-04",
+  "start": "2026-09-05",
+  "today": "2026-12-05",
   "rows": [
-    {
-      "league": "E0",
-      "date": "2026-09-04",
-      "home": "Ipswich Town FC",
-      "away": "Liverpool FC",
-      "hg": 0,
-      "ag": 2
-    },
-    {
-      "league": "SP1",
-      "date": "2026-09-04",
-      "home": "Real Betis Balompié",
-      "away": "Real Madrid CF",
-      "hg": 1,
-      "ag": 0
-    },
-    {
-      "league": "D1",
-      "date": "2026-09-04",
-      "home": "VfB Stuttgart",
-      "away": "1. FC Köln",
-      "hg": 4,
-      "ag": 1
-    },
-    {
-      "league": "I1",
-      "date": "2026-09-04",
-      "home": "Genoa CFC",
-      "away": "Como 1907",
-      "hg": 1,
-      "ag": 4
-    },
-    {
-      "league": "F1",
-      "date": "2026-09-04",
-      "home": "Olympique Lyonnais",
-      "away": "AJ Auxerre",
-      "hg": 3,
-      "ag": 1
-    },
-    {
-      "league": "F1",
-      "date": "2026-09-04",
-      "home": "Paris Saint-Germain FC",
-      "away": "AS Monaco FC",
-      "hg": 1,
-      "ag": 2
-    },
     {
       "league": "E0",
       "date": "2026-09-05",
