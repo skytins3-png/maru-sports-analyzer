@@ -1,8 +1,8 @@
 {
   "source": "https://github.com/openfootball/football.json",
   "license": "CC0-1.0",
-  "start": "2026-09-08",
-  "today": "2026-12-08",
+  "start": "2026-09-09",
+  "today": "2026-12-09",
   "rows": [
     {
       "league": "SP1",
