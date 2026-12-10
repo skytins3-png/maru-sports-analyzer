@@ -506,7 +506,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 1,
+      "score": [
+        3,
+        3
+      ],
+      "settledAt": "2026-12-10T23:00:12.758Z"
     },
     {
       "id": "SP1|2026-12-05|Villarreal|Sociedad",
@@ -597,7 +603,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        3,
+        1
+      ],
+      "settledAt": "2026-12-10T23:00:12.758Z"
     },
     {
       "id": "E0|2026-12-05|Brentford|Man City",
@@ -688,7 +700,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 1,
+      "score": [
+        1,
+        1
+      ],
+      "settledAt": "2026-12-10T23:00:12.758Z"
     },
     {
       "id": "SP1|2026-12-06|Osasuna|Elche",
@@ -779,7 +797,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        2,
+        0
+      ],
+      "settledAt": "2026-12-10T23:00:12.758Z"
     },
     {
       "id": "E0|2026-12-06|Everton|Fulham",
@@ -870,7 +894,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 1,
+      "score": [
+        2,
+        2
+      ],
+      "settledAt": "2026-12-10T23:00:12.758Z"
     },
     {
       "id": "I1|2026-12-06|Milan|Parma",
@@ -961,7 +991,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        1,
+        0
+      ],
+      "settledAt": "2026-12-10T23:00:12.758Z"
     },
     {
       "id": "SP1|2026-12-06|Ath Madrid|Betis",
@@ -1052,7 +1088,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 2,
+      "score": [
+        5,
+        6
+      ],
+      "settledAt": "2026-12-10T23:00:12.758Z"
     },
     {
       "id": "SP1|2026-12-07|Sevilla|Malaga",
@@ -1143,7 +1185,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        6,
+        1
+      ],
+      "settledAt": "2026-12-10T23:00:12.758Z"
     }
   ]
 }
