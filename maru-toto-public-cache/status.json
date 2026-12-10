@@ -1,39 +1,39 @@
 {
-  "last_attempt": "2026-12-07T19:50:35.025449+00:00",
+  "last_attempt": "2026-12-10T22:59:55.634632+00:00",
   "success": 5,
   "leagues": {
     "2627/E0": {
-      "rows": 130,
-      "last_success": "2026-12-07T19:50:35.025449+00:00",
-      "last_attempt": "2026-12-07T19:50:35.025449+00:00",
+      "rows": 140,
+      "last_success": "2026-12-10T22:59:55.634632+00:00",
+      "last_attempt": "2026-12-10T22:59:55.634632+00:00",
       "state": "ok",
       "source": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
     },
     "2627/SP1": {
-      "rows": 141,
-      "last_success": "2026-12-07T19:50:35.025449+00:00",
-      "last_attempt": "2026-12-07T19:50:35.025449+00:00",
+      "rows": 152,
+      "last_success": "2026-12-10T22:59:55.634632+00:00",
+      "last_attempt": "2026-12-10T22:59:55.634632+00:00",
       "state": "ok",
       "source": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv"
     },
     "2627/D1": {
-      "rows": 99,
-      "last_success": "2026-12-07T19:50:35.025449+00:00",
-      "last_attempt": "2026-12-07T19:50:35.025449+00:00",
+      "rows": 108,
+      "last_success": "2026-12-10T22:59:55.634632+00:00",
+      "last_attempt": "2026-12-10T22:59:55.634632+00:00",
       "state": "ok",
       "source": "https://www.football-data.co.uk/mmz4281/2627/D1.csv"
     },
     "2627/I1": {
-      "rows": 130,
-      "last_success": "2026-12-07T19:50:35.025449+00:00",
-      "last_attempt": "2026-12-07T19:50:35.025449+00:00",
+      "rows": 140,
+      "last_success": "2026-12-10T22:59:55.634632+00:00",
+      "last_attempt": "2026-12-10T22:59:55.634632+00:00",
       "state": "ok",
       "source": "https://www.football-data.co.uk/mmz4281/2627/I1.csv"
     },
     "2627/F1": {
-      "rows": 108,
-      "last_success": "2026-12-07T19:50:35.025449+00:00",
-      "last_attempt": "2026-12-07T19:50:35.025449+00:00",
+      "rows": 117,
+      "last_success": "2026-12-10T22:59:55.634632+00:00",
+      "last_attempt": "2026-12-10T22:59:55.634632+00:00",
       "state": "ok",
       "source": "https://www.football-data.co.uk/mmz4281/2627/F1.csv"
     }
