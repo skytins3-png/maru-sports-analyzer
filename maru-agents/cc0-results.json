@@ -1,41 +1,9 @@
 {
   "source": "https://github.com/openfootball/football.json",
   "license": "CC0-1.0",
-  "start": "2026-09-11",
-  "today": "2026-12-11",
+  "start": "2026-09-12",
+  "today": "2026-12-12",
   "rows": [
-    {
-      "league": "SP1",
-      "date": "2026-09-11",
-      "home": "Sevilla FC",
-      "away": "Valencia CF",
-      "hg": 1,
-      "ag": 0
-    },
-    {
-      "league": "D1",
-      "date": "2026-09-11",
-      "home": "1. FC Union Berlin",
-      "away": "FC Schalke 04",
-      "hg": 1,
-      "ag": 3
-    },
-    {
-      "league": "I1",
-      "date": "2026-09-11",
-      "home": "Venezia FC",
-      "away": "ACF Fiorentina",
-      "hg": 2,
-      "ag": 4
-    },
-    {
-      "league": "F1",
-      "date": "2026-09-11",
-      "home": "Stade Rennais FC 1901",
-      "away": "Olympique de Marseille",
-      "hg": 1,
-      "ag": 0
-    },
     {
       "league": "E0",
       "date": "2026-09-12",
