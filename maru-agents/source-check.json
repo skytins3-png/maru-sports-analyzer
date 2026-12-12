@@ -1,52 +1,52 @@
 {
-  "updated": "2026-12-11T22:13:17.706Z",
-  "start": "2026-09-12",
-  "today": "2026-12-12",
-  "records": 100,
+  "updated": "2026-12-12T20:56:05.075Z",
+  "start": "2026-09-13",
+  "today": "2026-12-13",
+  "records": 75,
   "checks": [
     {
       "league": "E0",
       "season": "2026-27",
       "state": "stale",
-      "rows": 20,
+      "rows": 13,
       "last": "2026-09-20",
-      "ageDays": 83,
+      "ageDays": 84,
       "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json"
     },
     {
       "league": "SP1",
       "season": "2026-27",
       "state": "stale",
-      "rows": 27,
+      "rows": 23,
       "last": "2026-09-20",
-      "ageDays": 83,
+      "ageDays": 84,
       "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/es.1.json"
     },
     {
       "league": "D1",
       "season": "2026-27",
       "state": "stale",
-      "rows": 17,
+      "rows": 11,
       "last": "2026-09-20",
-      "ageDays": 83,
+      "ageDays": 84,
       "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json"
     },
     {
       "league": "I1",
       "season": "2026-27",
       "state": "stale",
-      "rows": 19,
+      "rows": 16,
       "last": "2026-09-20",
-      "ageDays": 83,
+      "ageDays": 84,
       "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/it.1.json"
     },
     {
       "league": "F1",
       "season": "2026-27",
       "state": "stale",
-      "rows": 17,
+      "rows": 12,
       "last": "2026-09-20",
-      "ageDays": 83,
+      "ageDays": 84,
       "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json"
     }
   ],
