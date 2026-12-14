@@ -1,49 +1,9 @@
 {
   "source": "https://github.com/openfootball/football.json",
   "license": "CC0-1.0",
-  "start": "2026-09-14",
-  "today": "2026-12-14",
+  "start": "2026-09-15",
+  "today": "2026-12-15",
   "rows": [
-    {
-      "league": "E0",
-      "date": "2026-09-14",
-      "home": "Leeds United FC",
-      "away": "Newcastle United FC",
-      "hg": 4,
-      "ag": 1
-    },
-    {
-      "league": "SP1",
-      "date": "2026-09-14",
-      "home": "Villarreal CF",
-      "away": "Real Betis Balompié",
-      "hg": 1,
-      "ag": 2
-    },
-    {
-      "league": "I1",
-      "date": "2026-09-14",
-      "home": "Como 1907",
-      "away": "Parma Calcio 1913",
-      "hg": 2,
-      "ag": 1
-    },
-    {
-      "league": "I1",
-      "date": "2026-09-14",
-      "home": "Torino FC",
-      "away": "AS Roma",
-      "hg": 0,
-      "ag": 2
-    },
-    {
-      "league": "I1",
-      "date": "2026-09-14",
-      "home": "FC Internazionale Milano",
-      "away": "Udinese Calcio",
-      "hg": 5,
-      "ag": 3
-    },
     {
       "league": "SP1",
       "date": "2026-09-15",
