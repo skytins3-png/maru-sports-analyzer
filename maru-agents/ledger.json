@@ -1282,7 +1282,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 1,
+      "score": [
+        0,
+        0
+      ],
+      "settledAt": "2026-12-15T02:03:08.406Z"
     },
     {
       "id": "E0|2026-12-12|Fulham|Brentford",
@@ -1373,7 +1379,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 2,
+      "score": [
+        0,
+        2
+      ],
+      "settledAt": "2026-12-15T02:03:08.406Z"
     },
     {
       "id": "E0|2026-12-12|Liverpool|Leeds",
@@ -1464,7 +1476,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 1,
+      "score": [
+        0,
+        0
+      ],
+      "settledAt": "2026-12-15T02:03:08.406Z"
     },
     {
       "id": "SP1|2026-12-12|Villarreal|Vallecano",
@@ -1555,7 +1573,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        2,
+        0
+      ],
+      "settledAt": "2026-12-15T02:03:08.406Z"
     },
     {
       "id": "SP1|2026-12-13|Ath Madrid|Valencia",
@@ -1646,7 +1670,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 1,
+      "score": [
+        2,
+        2
+      ],
+      "settledAt": "2026-12-15T02:03:08.406Z"
     },
     {
       "id": "E0|2026-12-13|Crystal Palace|Man United",
@@ -1737,7 +1767,13 @@
         ]
       ],
       "market": "normal",
-      "state": "pending"
+      "state": "settled",
+      "actual": 0,
+      "score": [
+        2,
+        1
+      ],
+      "settledAt": "2026-12-15T02:03:08.406Z"
     }
   ]
 }
