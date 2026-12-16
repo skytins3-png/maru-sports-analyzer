@@ -1,33 +1,9 @@
 {
   "source": "https://github.com/openfootball/football.json",
   "license": "CC0-1.0",
-  "start": "2026-09-15",
-  "today": "2026-12-15",
+  "start": "2026-09-16",
+  "today": "2026-12-16",
   "rows": [
-    {
-      "league": "SP1",
-      "date": "2026-09-15",
-      "home": "Rayo Vallecano de Madrid",
-      "away": "RCD Espanyol de Barcelona",
-      "hg": 2,
-      "ag": 1
-    },
-    {
-      "league": "SP1",
-      "date": "2026-09-15",
-      "home": "Deportivo Alavés",
-      "away": "Valencia CF",
-      "hg": 0,
-      "ag": 1
-    },
-    {
-      "league": "SP1",
-      "date": "2026-09-15",
-      "home": "Elche CF",
-      "away": "Real Madrid CF",
-      "hg": 2,
-      "ag": 3
-    },
     {
       "league": "SP1",
       "date": "2026-09-16",
