@@ -1,25 +1,9 @@
 {
   "source": "https://github.com/openfootball/football.json",
   "license": "CC0-1.0",
-  "start": "2026-09-17",
-  "today": "2026-12-17",
+  "start": "2026-09-18",
+  "today": "2026-12-18",
   "rows": [
-    {
-      "league": "SP1",
-      "date": "2026-09-17",
-      "home": "Real Betis Balompié",
-      "away": "Getafe CF",
-      "hg": 1,
-      "ag": 0
-    },
-    {
-      "league": "SP1",
-      "date": "2026-09-17",
-      "home": "Málaga CF",
-      "away": "Villarreal CF",
-      "hg": 1,
-      "ag": 3
-    },
     {
       "league": "E0",
       "date": "2026-09-18",
