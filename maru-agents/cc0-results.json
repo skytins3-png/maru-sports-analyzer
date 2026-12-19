@@ -1,49 +1,9 @@
 {
   "source": "https://github.com/openfootball/football.json",
   "license": "CC0-1.0",
-  "start": "2026-09-18",
-  "today": "2026-12-18",
+  "start": "2026-09-19",
+  "today": "2026-12-19",
   "rows": [
-    {
-      "league": "E0",
-      "date": "2026-09-18",
-      "home": "Brentford FC",
-      "away": "Chelsea FC",
-      "hg": 3,
-      "ag": 0
-    },
-    {
-      "league": "SP1",
-      "date": "2026-09-18",
-      "home": "RCD Espanyol de Barcelona",
-      "away": "Elche CF",
-      "hg": 1,
-      "ag": 3
-    },
-    {
-      "league": "D1",
-      "date": "2026-09-18",
-      "home": "FC Bayern München",
-      "away": "1. FC Union Berlin",
-      "hg": 7,
-      "ag": 0
-    },
-    {
-      "league": "I1",
-      "date": "2026-09-18",
-      "home": "AC Monza",
-      "away": "US Sassuolo Calcio",
-      "hg": 2,
-      "ag": 1
-    },
-    {
-      "league": "F1",
-      "date": "2026-09-18",
-      "home": "AS Monaco FC",
-      "away": "Racing Club de Lens",
-      "hg": 2,
-      "ag": 1
-    },
     {
       "league": "E0",
       "date": "2026-09-19",
