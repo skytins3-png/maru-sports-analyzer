@@ -1,5 +1,5 @@
 {
-  "last_attempt": "2026-12-20T17:45:17.442441+09:00",
+  "last_attempt": "2026-12-21T00:14:26.196117+09:00",
   "games": {
     "proto": {
       "round": "260150",
@@ -2127,10 +2127,11 @@
           ]
         }
       ],
-      "state": "ok",
+      "state": "error",
       "source": "https://www.zentoto.com/proto/mixer",
       "last_success": "2026-12-20T17:45:17.442441+09:00",
-      "last_attempt": "2026-12-20T17:45:17.442441+09:00"
+      "last_attempt": "2026-12-21T00:14:26.196117+09:00",
+      "error": "The read operation timed out"
     },
     "wdl": {
       "round": "260076",
@@ -2280,8 +2281,8 @@
       "state": "error",
       "source": "https://www.zentoto.com/toto/soccer",
       "last_success": "2026-12-19T22:13:10.909915+09:00",
-      "last_attempt": "2026-12-20T17:45:17.442441+09:00",
-      "error": "round closed or not yet open"
+      "last_attempt": "2026-12-21T00:14:26.196117+09:00",
+      "error": "The read operation timed out"
     }
   }
 }
