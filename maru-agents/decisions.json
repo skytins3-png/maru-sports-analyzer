@@ -3283,9 +3283,9 @@
         "logloss": 1.0848591479672367
       },
       "live": {
-        "saved": 0,
+        "saved": 1,
         "settled": 19,
-        "pending": 6,
+        "pending": 7,
         "liveSelected": {
           "n": 19,
           "correct": 11,
@@ -3421,7 +3421,7 @@
         ],
         "fixtureFresh": true
       },
-      "updated": "2026-12-20T23:48:22.915Z"
+      "updated": "2026-12-21T02:00:54.902Z"
     }
   ]
 }
