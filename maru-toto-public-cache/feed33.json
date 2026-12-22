@@ -1,61 +1,9 @@
 {
-  "last_attempt": "2026-12-23T00:51:25.234179+09:00",
+  "last_attempt": "2026-12-23T06:26:42.480293+09:00",
   "games": {
     "proto": {
       "round": "260151",
       "rows": [
-        {
-          "no": "003",
-          "kickoff": "2026-12-23T05:00:00+09:00",
-          "home": "인테르나치오날레 밀라노",
-          "away": "SS라치오",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.63,
-            3.6,
-            3.85
-          ]
-        },
-        {
-          "no": "004",
-          "kickoff": "2026-12-23T05:00:00+09:00",
-          "home": "인테르나치오날레 밀라노",
-          "away": "SS라치오",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            2.65,
-            3.45,
-            2.07
-          ]
-        },
-        {
-          "no": "005",
-          "kickoff": "2026-12-23T05:00:00+09:00",
-          "home": "인테르나치오날레 밀라노",
-          "away": "SS라치오",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.54,
-            null,
-            2.05
-          ]
-        },
-        {
-          "no": "006",
-          "kickoff": "2026-12-23T05:00:00+09:00",
-          "home": "인테르나치오날레 밀라노",
-          "away": "SS라치오",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
         {
           "no": "007",
           "kickoff": "2026-12-23T09:00:00+09:00",
@@ -423,8 +371,8 @@
       ],
       "state": "ok",
       "source": "https://www.zentoto.com/proto/mixer",
-      "last_success": "2026-12-23T00:51:25.234179+09:00",
-      "last_attempt": "2026-12-23T00:51:25.234179+09:00"
+      "last_success": "2026-12-23T06:26:42.480293+09:00",
+      "last_attempt": "2026-12-23T06:26:42.480293+09:00"
     },
     "wdl": {
       "round": "260076",
@@ -574,7 +522,7 @@
       "state": "error",
       "source": "https://www.zentoto.com/toto/soccer",
       "last_success": "2026-12-19T22:13:10.909915+09:00",
-      "last_attempt": "2026-12-23T00:51:25.234179+09:00",
+      "last_attempt": "2026-12-23T06:26:42.480293+09:00",
       "error": "round closed or not yet open"
     }
   }
