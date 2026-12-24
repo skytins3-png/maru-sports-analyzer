@@ -3908,9 +3908,9 @@
             "logloss": 1.0040785690047367
           }
         ],
-        "fixtureFresh": true
+        "fixtureFresh": false
       },
-      "updated": "2026-12-24T01:55:14.792Z"
+      "updated": "2026-12-24T08:46:26.336Z"
     }
   ]
 }
