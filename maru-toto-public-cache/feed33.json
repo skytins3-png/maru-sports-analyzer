@@ -1,245 +1,9 @@
 {
-  "last_attempt": "2026-12-27T04:42:25.917687+09:00",
+  "last_attempt": "2026-12-27T08:04:14.570292+09:00",
   "games": {
     "proto": {
       "round": "260153",
       "rows": [
-        {
-          "no": "309",
-          "kickoff": "2026-12-27T05:00:00+09:00",
-          "home": "뉴캐슬 유나이티드",
-          "away": "맨체스터 시티",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            3.0,
-            3.65,
-            1.89
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "310",
-          "kickoff": "2026-12-27T05:00:00+09:00",
-          "home": "뉴캐슬 유나이티드",
-          "away": "맨체스터 시티",
-          "market": "handicap",
-          "line": "H+1.0",
-          "odds": [
-            1.75,
-            3.75,
-            3.35
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "311",
-          "kickoff": "2026-12-27T05:00:00+09:00",
-          "home": "뉴캐슬 유나이티드",
-          "away": "맨체스터 시티",
-          "market": "handicap",
-          "line": "H+2.0",
-          "odds": [
-            1.24,
-            5.4,
-            6.9
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "312",
-          "kickoff": "2026-12-27T05:00:00+09:00",
-          "home": "뉴캐슬 유나이티드",
-          "away": "맨체스터 시티",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.52,
-            null,
-            2.15
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "313",
-          "kickoff": "2026-12-27T05:00:00+09:00",
-          "home": "뉴캐슬 유나이티드",
-          "away": "맨체스터 시티",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "314",
-          "kickoff": "2026-12-27T05:30:00+09:00",
-          "home": "애틀랜타 호크스",
-          "away": "샬럿 호네츠",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.36,
-            null,
-            2.58
-          ]
-        },
-        {
-          "no": "315",
-          "kickoff": "2026-12-27T05:30:00+09:00",
-          "home": "애틀랜타 호크스",
-          "away": "샬럿 호네츠",
-          "market": "handicap",
-          "line": "H-5.5",
-          "odds": [
-            1.8,
-            null,
-            1.76
-          ]
-        },
-        {
-          "no": "316",
-          "kickoff": "2026-12-27T05:30:00+09:00",
-          "home": "애틀랜타 호크스",
-          "away": "샬럿 호네츠",
-          "market": "uo",
-          "line": "U/O215.5",
-          "odds": [
-            1.8,
-            null,
-            1.76
-          ]
-        },
-        {
-          "no": "317",
-          "kickoff": "2026-12-27T05:30:00+09:00",
-          "home": "애틀랜타 호크스",
-          "away": "샬럿 호네츠",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
-        {
-          "no": "318",
-          "kickoff": "2026-12-27T07:00:00+09:00",
-          "home": "유타 재즈",
-          "away": "인디애나 페이서스",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            2.23,
-            null,
-            1.48
-          ]
-        },
-        {
-          "no": "319",
-          "kickoff": "2026-12-27T07:00:00+09:00",
-          "home": "유타 재즈",
-          "away": "인디애나 페이서스",
-          "market": "handicap",
-          "line": "H+3.5",
-          "odds": [
-            1.8,
-            null,
-            1.76
-          ]
-        },
-        {
-          "no": "320",
-          "kickoff": "2026-12-27T07:00:00+09:00",
-          "home": "유타 재즈",
-          "away": "인디애나 페이서스",
-          "market": "uo",
-          "line": "U/O232.5",
-          "odds": [
-            1.81,
-            null,
-            1.75
-          ]
-        },
-        {
-          "no": "321",
-          "kickoff": "2026-12-27T07:00:00+09:00",
-          "home": "유타 재즈",
-          "away": "인디애나 페이서스",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
-        {
-          "no": "322",
-          "kickoff": "2026-12-27T08:00:00+09:00",
-          "home": "브루클린 네츠",
-          "away": "뉴올리언스 펠리컨스",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.6,
-            null,
-            2.01
-          ]
-        },
-        {
-          "no": "323",
-          "kickoff": "2026-12-27T08:00:00+09:00",
-          "home": "브루클린 네츠",
-          "away": "뉴올리언스 펠리컨스",
-          "market": "handicap",
-          "line": "H-2.5",
-          "odds": [
-            1.8,
-            null,
-            1.76
-          ]
-        },
-        {
-          "no": "324",
-          "kickoff": "2026-12-27T08:00:00+09:00",
-          "home": "브루클린 네츠",
-          "away": "뉴올리언스 펠리컨스",
-          "market": "uo",
-          "line": "U/O226.5",
-          "odds": [
-            1.8,
-            null,
-            1.76
-          ]
-        },
-        {
-          "no": "325",
-          "kickoff": "2026-12-27T08:00:00+09:00",
-          "home": "브루클린 네츠",
-          "away": "뉴올리언스 펠리컨스",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
         {
           "no": "326",
           "kickoff": "2026-12-27T09:00:00+09:00",
@@ -1045,8 +809,8 @@
       ],
       "state": "ok",
       "source": "https://www.zentoto.com/proto/mixer",
-      "last_success": "2026-12-27T04:42:25.917687+09:00",
-      "last_attempt": "2026-12-27T04:42:25.917687+09:00"
+      "last_success": "2026-12-27T08:04:14.570292+09:00",
+      "last_attempt": "2026-12-27T08:04:14.570292+09:00"
     },
     "wdl": {
       "round": "260077",
@@ -1196,7 +960,7 @@
       "state": "error",
       "source": "https://www.zentoto.com/toto/soccer",
       "last_success": "2026-12-26T17:37:06.211697+09:00",
-      "last_attempt": "2026-12-27T04:42:25.917687+09:00",
+      "last_attempt": "2026-12-27T08:04:14.570292+09:00",
       "error": "round closed or not yet open"
     }
   }
