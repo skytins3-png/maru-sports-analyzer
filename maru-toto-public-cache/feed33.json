@@ -1,141 +1,9 @@
 {
-  "last_attempt": "2026-12-27T00:16:50.745949+09:00",
+  "last_attempt": "2026-12-27T04:42:25.917687+09:00",
   "games": {
     "proto": {
       "round": "260153",
       "rows": [
-        {
-          "no": "300",
-          "kickoff": "2026-12-27T02:30:00+09:00",
-          "home": "헐 시티",
-          "away": "리버풀",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            5.2,
-            4.35,
-            1.4
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "301",
-          "kickoff": "2026-12-27T02:30:00+09:00",
-          "home": "헐 시티",
-          "away": "리버풀",
-          "market": "handicap",
-          "line": "H+1.0",
-          "odds": [
-            2.5,
-            3.65,
-            2.16
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "302",
-          "kickoff": "2026-12-27T02:30:00+09:00",
-          "home": "헐 시티",
-          "away": "리버풀",
-          "market": "handicap",
-          "line": "H+2.0",
-          "odds": [
-            1.59,
-            4.15,
-            3.75
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "303",
-          "kickoff": "2026-12-27T02:30:00+09:00",
-          "home": "헐 시티",
-          "away": "리버풀",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.67,
-            null,
-            1.91
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "304",
-          "kickoff": "2026-12-27T02:30:00+09:00",
-          "home": "헐 시티",
-          "away": "리버풀",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "305",
-          "kickoff": "2026-12-27T03:00:00+09:00",
-          "home": "워싱턴 위저즈",
-          "away": "포틀랜드 트레일블레이저스",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            2.61,
-            null,
-            1.35
-          ]
-        },
-        {
-          "no": "306",
-          "kickoff": "2026-12-27T03:00:00+09:00",
-          "home": "워싱턴 위저즈",
-          "away": "포틀랜드 트레일블레이저스",
-          "market": "handicap",
-          "line": "H+5.5",
-          "odds": [
-            1.77,
-            null,
-            1.79
-          ]
-        },
-        {
-          "no": "307",
-          "kickoff": "2026-12-27T03:00:00+09:00",
-          "home": "워싱턴 위저즈",
-          "away": "포틀랜드 트레일블레이저스",
-          "market": "uo",
-          "line": "U/O223.5",
-          "odds": [
-            1.77,
-            null,
-            1.79
-          ]
-        },
-        {
-          "no": "308",
-          "kickoff": "2026-12-27T03:00:00+09:00",
-          "home": "워싱턴 위저즈",
-          "away": "포틀랜드 트레일블레이저스",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
         {
           "no": "309",
           "kickoff": "2026-12-27T05:00:00+09:00",
@@ -1177,8 +1045,8 @@
       ],
       "state": "ok",
       "source": "https://www.zentoto.com/proto/mixer",
-      "last_success": "2026-12-27T00:16:50.745949+09:00",
-      "last_attempt": "2026-12-27T00:16:50.745949+09:00"
+      "last_success": "2026-12-27T04:42:25.917687+09:00",
+      "last_attempt": "2026-12-27T04:42:25.917687+09:00"
     },
     "wdl": {
       "round": "260077",
@@ -1328,7 +1196,7 @@
       "state": "error",
       "source": "https://www.zentoto.com/toto/soccer",
       "last_success": "2026-12-26T17:37:06.211697+09:00",
-      "last_attempt": "2026-12-27T00:16:50.745949+09:00",
+      "last_attempt": "2026-12-27T04:42:25.917687+09:00",
       "error": "round closed or not yet open"
     }
   }
