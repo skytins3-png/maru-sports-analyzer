@@ -1,32 +1,9 @@
 {
   "state": "ok",
   "source": "https://todaylotto.kr/toto/games",
-  "last_success": "2026-12-27T18:27:20.429620+09:00",
-  "last_attempt": "2026-12-27T18:27:20.429620+09:00",
+  "last_success": "2026-12-28T01:38:07.265139+09:00",
+  "last_attempt": "2026-12-28T01:38:07.265139+09:00",
   "rounds": [
-    {
-      "category": "축구토토",
-      "kind": "스페셜",
-      "round": 74,
-      "closes": "2026-12-27T23:00:00+09:00",
-      "fixtures": [
-        {
-          "no": "1",
-          "kickoff": "2026-12-27T23:00:00+09:00",
-          "label": "EPL 코번 코번트리 vs 첼시 첼시"
-        },
-        {
-          "no": "2",
-          "kickoff": "2026-12-28T01:30:00+09:00",
-          "label": "EPL 맨체 맨체스U vs 노팅엄F 노팅"
-        },
-        {
-          "no": "3",
-          "kickoff": "2026-12-28T04:00:00+09:00",
-          "label": "EPL 크리 크리스털 vs 아스널 아스널"
-        }
-      ]
-    },
     {
       "category": "농구토토",
       "kind": "매치",
