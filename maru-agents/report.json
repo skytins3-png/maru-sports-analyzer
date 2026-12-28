@@ -336,9 +336,9 @@
     "brier": 0.658971781560987,
     "logloss": 1.0848591479672367
   },
-  "updated": "2026-12-28T01:02:20.983Z",
+  "updated": "2026-12-28T01:42:14.261Z",
   "live": {
-    "saved": 2,
+    "saved": 0,
     "settled": 19,
     "pending": 13,
     "liveSelected": {
