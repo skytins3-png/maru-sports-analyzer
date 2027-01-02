@@ -1,501 +1,9 @@
 {
-  "last_attempt": "2027-01-02T15:23:41.412156+09:00",
+  "last_attempt": "2027-01-02T23:03:21.905127+09:00",
   "games": {
     "proto": {
       "round": "270002",
       "rows": [
-        {
-          "no": "888",
-          "kickoff": "2027-01-02T16:00:00+09:00",
-          "home": "신한은행 에스버드",
-          "away": "하나은행",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.47,
-            null,
-            2.26
-          ]
-        },
-        {
-          "no": "890",
-          "kickoff": "2027-01-02T16:00:00+09:00",
-          "home": "신한은행 에스버드",
-          "away": "하나은행",
-          "market": "handicap",
-          "line": "H-3.5",
-          "odds": [
-            1.82,
-            null,
-            1.74
-          ]
-        },
-        {
-          "no": "891",
-          "kickoff": "2027-01-02T16:00:00+09:00",
-          "home": "신한은행 에스버드",
-          "away": "하나은행",
-          "market": "uo",
-          "line": "U/O136.5",
-          "odds": [
-            1.75,
-            null,
-            1.81
-          ]
-        },
-        {
-          "no": "892",
-          "kickoff": "2027-01-02T16:00:00+09:00",
-          "home": "신한은행 에스버드",
-          "away": "하나은행",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
-        {
-          "no": "893",
-          "kickoff": "2027-01-02T16:00:00+09:00",
-          "home": "IBK기업은행 알토스",
-          "away": "흥국생명 핑크스파이더스",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.31,
-            null,
-            2.78
-          ]
-        },
-        {
-          "no": "894",
-          "kickoff": "2027-01-02T16:00:00+09:00",
-          "home": "IBK기업은행 알토스",
-          "away": "흥국생명 핑크스파이더스",
-          "market": "handicap",
-          "line": "H-1.5",
-          "odds": [
-            1.62,
-            null,
-            1.98
-          ]
-        },
-        {
-          "no": "895",
-          "kickoff": "2027-01-02T16:00:00+09:00",
-          "home": "IBK기업은행 알토스",
-          "away": "흥국생명 핑크스파이더스",
-          "market": "uo",
-          "line": "U/O179.5",
-          "odds": [
-            1.89,
-            null,
-            1.68
-          ]
-        },
-        {
-          "no": "896",
-          "kickoff": "2027-01-02T16:00:00+09:00",
-          "home": "IBK기업은행 알토스",
-          "away": "흥국생명 핑크스파이더스",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ]
-        },
-        {
-          "no": "897",
-          "kickoff": "2027-01-02T17:40:00+09:00",
-          "home": "시드니FC",
-          "away": "브리즈번 로어",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.71,
-            3.5,
-            3.75
-          ]
-        },
-        {
-          "no": "898",
-          "kickoff": "2027-01-02T17:40:00+09:00",
-          "home": "시드니FC",
-          "away": "브리즈번 로어",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            3.05,
-            3.35,
-            1.96
-          ]
-        },
-        {
-          "no": "899",
-          "kickoff": "2027-01-02T17:40:00+09:00",
-          "home": "시드니FC",
-          "away": "브리즈번 로어",
-          "market": "uo",
-          "line": "U/O2.5",
-          "odds": [
-            1.86,
-            null,
-            1.71
-          ]
-        },
-        {
-          "no": "900",
-          "kickoff": "2027-01-02T17:40:00+09:00",
-          "home": "시드니FC",
-          "away": "브리즈번 로어",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.81,
-            null,
-            1.79
-          ]
-        },
-        {
-          "no": "901",
-          "kickoff": "2027-01-02T20:30:00+09:00",
-          "home": "칼리아리",
-          "away": "제노아",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            2.49,
-            2.85,
-            2.6
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "902",
-          "kickoff": "2027-01-02T20:30:00+09:00",
-          "home": "칼리아리",
-          "away": "제노아",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            5.9,
-            3.75,
-            1.43
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "903",
-          "kickoff": "2027-01-02T20:30:00+09:00",
-          "home": "칼리아리",
-          "away": "제노아",
-          "market": "uo",
-          "line": "U/O2.5",
-          "odds": [
-            1.45,
-            null,
-            2.3
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "904",
-          "kickoff": "2027-01-02T20:30:00+09:00",
-          "home": "칼리아리",
-          "away": "제노아",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.82,
-            null,
-            1.78
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "905",
-          "kickoff": "2027-01-02T21:30:00+09:00",
-          "home": "브라이턴&호브 앨비언",
-          "away": "맨체스터 유나이티드",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            1.7,
-            3.8,
-            3.5
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "906",
-          "kickoff": "2027-01-02T21:30:00+09:00",
-          "home": "브라이턴&호브 앨비언",
-          "away": "맨체스터 유나이티드",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            2.9,
-            3.6,
-            1.95
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "907",
-          "kickoff": "2027-01-02T21:30:00+09:00",
-          "home": "브라이턴&호브 앨비언",
-          "away": "맨체스터 유나이티드",
-          "market": "handicap",
-          "line": "H-2.0",
-          "odds": [
-            5.6,
-            5.0,
-            1.32
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "908",
-          "kickoff": "2027-01-02T21:30:00+09:00",
-          "home": "브라이턴&호브 앨비언",
-          "away": "맨체스터 유나이티드",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.52,
-            null,
-            2.15
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "909",
-          "kickoff": "2027-01-02T21:30:00+09:00",
-          "home": "브라이턴&호브 앨비언",
-          "away": "맨체스터 유나이티드",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "E0",
-          "sport": "football"
-        },
-        {
-          "no": "910",
-          "kickoff": "2027-01-02T22:00:00+09:00",
-          "home": "라요 바예카노",
-          "away": "아틀레티코 마드리드",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            4.15,
-            3.7,
-            1.6
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "911",
-          "kickoff": "2027-01-02T22:00:00+09:00",
-          "home": "라요 바예카노",
-          "away": "아틀레티코 마드리드",
-          "market": "handicap",
-          "line": "H+1.0",
-          "odds": [
-            2.12,
-            3.4,
-            2.7
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "912",
-          "kickoff": "2027-01-02T22:00:00+09:00",
-          "home": "라요 바예카노",
-          "away": "아틀레티코 마드리드",
-          "market": "uo",
-          "line": "U/O2.5",
-          "odds": [
-            2.01,
-            null,
-            1.6
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "913",
-          "kickoff": "2027-01-02T22:00:00+09:00",
-          "home": "라요 바예카노",
-          "away": "아틀레티코 마드리드",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.81,
-            null,
-            1.79
-          ],
-          "period": "full",
-          "league": "SP1",
-          "sport": "football"
-        },
-        {
-          "no": "914",
-          "kickoff": "2027-01-02T23:00:00+09:00",
-          "home": "ACF피오렌티나",
-          "away": "SS라치오",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            3.15,
-            3.7,
-            1.82
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "915",
-          "kickoff": "2027-01-02T23:00:00+09:00",
-          "home": "ACF피오렌티나",
-          "away": "SS라치오",
-          "market": "handicap",
-          "line": "H+1.0",
-          "odds": [
-            1.78,
-            3.7,
-            3.3
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "916",
-          "kickoff": "2027-01-02T23:00:00+09:00",
-          "home": "ACF피오렌티나",
-          "away": "SS라치오",
-          "market": "uo",
-          "line": "U/O3.5",
-          "odds": [
-            1.48,
-            null,
-            2.23
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "917",
-          "kickoff": "2027-01-02T23:00:00+09:00",
-          "home": "ACF피오렌티나",
-          "away": "SS라치오",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.8,
-            null,
-            1.8
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "918",
-          "kickoff": "2027-01-02T23:00:00+09:00",
-          "home": "토리노",
-          "away": "베네치아",
-          "market": "normal",
-          "line": "",
-          "odds": [
-            2.09,
-            3.2,
-            2.9
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "919",
-          "kickoff": "2027-01-02T23:00:00+09:00",
-          "home": "토리노",
-          "away": "베네치아",
-          "market": "handicap",
-          "line": "H-1.0",
-          "odds": [
-            4.3,
-            3.55,
-            1.61
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "920",
-          "kickoff": "2027-01-02T23:00:00+09:00",
-          "home": "토리노",
-          "away": "베네치아",
-          "market": "uo",
-          "line": "U/O2.5",
-          "odds": [
-            1.69,
-            null,
-            1.88
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
-        {
-          "no": "921",
-          "kickoff": "2027-01-02T23:00:00+09:00",
-          "home": "토리노",
-          "away": "베네치아",
-          "market": "sum",
-          "line": "홀/짝",
-          "odds": [
-            1.81,
-            null,
-            1.79
-          ],
-          "period": "full",
-          "league": "I1",
-          "sport": "football"
-        },
         {
           "no": "922",
           "kickoff": "2027-01-03T00:00:00+09:00",
@@ -680,9 +188,9 @@
           "market": "normal",
           "line": "",
           "odds": [
-            1.18,
-            5.7,
-            8.8
+            1.15,
+            6.3,
+            9.3
           ],
           "period": "full",
           "league": "E0",
@@ -696,9 +204,9 @@
           "market": "handicap",
           "line": "H-1.0",
           "odds": [
-            1.6,
-            3.85,
-            3.95
+            1.56,
+            4.3,
+            3.8
           ],
           "period": "full",
           "league": "E0",
@@ -712,9 +220,9 @@
           "market": "handicap",
           "line": "H-2.0",
           "odds": [
-            2.35,
+            2.3,
             3.85,
-            2.22
+            2.26
           ],
           "period": "full",
           "league": "E0",
@@ -744,9 +252,9 @@
           "market": "uo",
           "line": "U/O3.5",
           "odds": [
-            1.8,
+            1.92,
             null,
-            1.76
+            1.66
           ],
           "period": "full",
           "league": "E0",
@@ -793,8 +301,8 @@
           "line": "H-1.0",
           "odds": [
             3.4,
-            3.3,
-            1.85
+            3.25,
+            1.87
           ],
           "period": "full",
           "league": "E0",
@@ -857,8 +365,8 @@
           "line": "",
           "odds": [
             1.89,
-            3.15,
-            3.45
+            3.0,
+            3.65
           ],
           "period": "full",
           "league": "E0",
@@ -936,9 +444,9 @@
           "market": "normal",
           "line": "",
           "odds": [
-            2.41,
-            3.2,
-            2.45
+            2.47,
+            2.95,
+            2.55
           ],
           "period": "full",
           "league": "SP1",
@@ -1000,9 +508,9 @@
           "market": "normal",
           "line": "",
           "odds": [
-            2.4,
+            2.55,
             3.45,
-            2.33
+            2.2
           ],
           "period": "full",
           "league": "F1",
@@ -1016,9 +524,9 @@
           "market": "handicap",
           "line": "H+1.0",
           "odds": [
-            1.49,
-            4.0,
-            4.65
+            1.54,
+            3.9,
+            4.35
           ],
           "period": "full",
           "league": "F1",
@@ -1160,9 +668,9 @@
           "market": "normal",
           "line": "",
           "odds": [
-            2.15,
+            2.08,
             3.5,
-            2.6
+            2.7
           ],
           "period": "full",
           "league": "E0",
@@ -1208,9 +716,9 @@
           "market": "uo",
           "line": "U/O2.5",
           "odds": [
-            2.15,
+            2.21,
             null,
-            1.52
+            1.49
           ],
           "period": "full",
           "league": "E0",
@@ -1240,9 +748,9 @@
           "market": "normal",
           "line": "",
           "odds": [
-            1.57,
-            3.85,
-            4.15
+            1.53,
+            4.0,
+            4.3
           ],
           "period": "full",
           "league": "SP1",
@@ -1437,8 +945,8 @@
           "line": "H+1.0",
           "odds": [
             4.7,
-            4.1,
-            1.47
+            4.55,
+            1.42
           ],
           "period": "full",
           "league": "SP1",
@@ -1596,9 +1104,9 @@
           "market": "handicap",
           "line": "H-1.0",
           "odds": [
-            3.2,
-            3.6,
-            1.83
+            3.5,
+            3.5,
+            1.77
           ],
           "period": "full",
           "league": "F1",
@@ -1612,9 +1120,9 @@
           "market": "uo",
           "line": "U/O2.5",
           "odds": [
-            2.17,
+            1.98,
             null,
-            1.51
+            1.62
           ],
           "period": "full",
           "league": "F1",
@@ -1941,9 +1449,9 @@
           "market": "handicap",
           "line": "H-5.5",
           "odds": [
-            1.77,
+            1.72,
             null,
-            1.79
+            1.84
           ]
         },
         {
@@ -2045,9 +1553,9 @@
           "market": "handicap",
           "line": "H-10.5",
           "odds": [
-            1.74,
+            1.69,
             null,
-            1.82
+            1.88
           ]
         },
         {
@@ -2212,11 +1720,11 @@
           "home": "포틀랜드 트레일블레이저스",
           "away": "보스턴 셀틱스",
           "market": "uo",
-          "line": "U/O216.5",
+          "line": "U/O221.5",
           "odds": [
-            1.75,
+            1.78,
             null,
-            1.81
+            1.78
           ]
         },
         {
@@ -3503,8 +3011,8 @@
       ],
       "state": "ok",
       "source": "https://www.zentoto.com/proto/mixer",
-      "last_success": "2027-01-02T15:23:41.412156+09:00",
-      "last_attempt": "2027-01-02T15:23:41.412156+09:00"
+      "last_success": "2027-01-02T23:03:21.905127+09:00",
+      "last_attempt": "2027-01-02T23:03:21.905127+09:00"
     },
     "wdl": {
       "round": "270001",
@@ -3651,10 +3159,11 @@
           ]
         }
       ],
-      "state": "ok",
+      "state": "error",
       "source": "https://www.zentoto.com/toto/soccer",
       "last_success": "2027-01-02T15:23:41.412156+09:00",
-      "last_attempt": "2027-01-02T15:23:41.412156+09:00"
+      "last_attempt": "2027-01-02T23:03:21.905127+09:00",
+      "error": "round closed or not yet open"
     }
   }
 }
